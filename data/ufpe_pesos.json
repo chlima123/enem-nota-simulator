@@ -1,0 +1,1908 @@
+{
+ "ADMINISTRAO|Recife": {
+  "curso": "ADMINISTRAÇÃO",
+  "campus": "Recife",
+  "pesos": {
+   "red": 2.5,
+   "nat": 1.0,
+   "hum": 2.0,
+   "ling": 2.0,
+   "mat": 2.5
+  },
+  "minimas": {
+   "red": 600,
+   "nat": 400,
+   "hum": 500,
+   "ling": 500,
+   "mat": 500
+  }
+ },
+ "ARQUEOLOGIA|Recife": {
+  "curso": "ARQUEOLOGIA",
+  "campus": "Recife",
+  "pesos": {
+   "red": 2.0,
+   "nat": 2.0,
+   "hum": 3.0,
+   "ling": 2.0,
+   "mat": 1.0
+  },
+  "minimas": {
+   "red": 400,
+   "nat": 250,
+   "hum": 300,
+   "ling": 250,
+   "mat": 200
+  }
+ },
+ "ARQUITETURA E URBANISMO|Recife": {
+  "curso": "ARQUITETURA E URBANISMO",
+  "campus": "Recife",
+  "pesos": {
+   "red": 2.0,
+   "nat": 2.0,
+   "hum": 2.5,
+   "ling": 1.5,
+   "mat": 2.0
+  },
+  "minimas": {
+   "red": 500,
+   "nat": 400,
+   "hum": 500,
+   "ling": 350,
+   "mat": 350
+  }
+ },
+ "ARTES VISUAIS|Recife": {
+  "curso": "ARTES VISUAIS –",
+  "campus": "Recife",
+  "pesos": {
+   "red": 4.0,
+   "nat": 1.0,
+   "hum": 2.0,
+   "ling": 2.0,
+   "mat": 1.0
+  },
+  "minimas": {
+   "red": 450,
+   "nat": 250,
+   "hum": 350,
+   "ling": 350,
+   "mat": 250
+  }
+ },
+ "ARTES VISUAIS BACHARELADO|Recife": {
+  "curso": "ARTES VISUAIS – BACHARELADO",
+  "campus": "Recife",
+  "pesos": {
+   "red": 4.0,
+   "nat": 1.0,
+   "hum": 2.0,
+   "ling": 2.0,
+   "mat": 1.0
+  },
+  "minimas": {
+   "red": 450,
+   "nat": 250,
+   "hum": 350,
+   "ling": 350,
+   "mat": 250
+  }
+ },
+ "BIBLIOTECONOMIA|Recife": {
+  "curso": "BIBLIOTECONOMIA",
+  "campus": "Recife",
+  "pesos": {
+   "red": 3.0,
+   "nat": 1.0,
+   "hum": 3.0,
+   "ling": 2.0,
+   "mat": 1.0
+  },
+  "minimas": {
+   "red": 400,
+   "nat": 100,
+   "hum": 500,
+   "ling": 500,
+   "mat": 150
+  }
+ },
+ "BIOMEDICINA|Recife": {
+  "curso": "BIOMEDICINA",
+  "campus": "Recife",
+  "pesos": {
+   "red": 2.5,
+   "nat": 3.5,
+   "hum": 1.0,
+   "ling": 1.0,
+   "mat": 2.0
+  },
+  "minimas": {
+   "red": 450,
+   "nat": 450,
+   "hum": 400,
+   "ling": 450,
+   "mat": 350
+  }
+ },
+ "CINCIAS ATUARIAIS|Recife": {
+  "curso": "CIÊNCIAS ATUARIAIS",
+  "campus": "Recife",
+  "pesos": {
+   "red": 1.0,
+   "nat": 1.0,
+   "hum": 2.0,
+   "ling": 2.0,
+   "mat": 4.0
+  },
+  "minimas": {
+   "red": 250,
+   "nat": 100,
+   "hum": 300,
+   "ling": 300,
+   "mat": 300
+  }
+ },
+ "CINCIAS BIOLGICAS|Recife": {
+  "curso": "CIÊNCIAS BIOLÓGICAS –",
+  "campus": "Recife",
+  "pesos": {
+   "red": 2.5,
+   "nat": 3.5,
+   "hum": 1.0,
+   "ling": 1.0,
+   "mat": 2.0
+  },
+  "minimas": {
+   "red": 450,
+   "nat": 450,
+   "hum": 400,
+   "ling": 450,
+   "mat": 350
+  }
+ },
+ "CINCIAS BIOLGICAS NFASE EM CINCIAS AMBIENTAIS|Recife": {
+  "curso": "CIÊNCIAS BIOLÓGICAS / ÊNFASE EM CIÊNCIAS AMBIENTAIS –",
+  "campus": "Recife",
+  "pesos": {
+   "red": 3.0,
+   "nat": 3.0,
+   "hum": 1.0,
+   "ling": 1.0,
+   "mat": 2.0
+  },
+  "minimas": {
+   "red": 450,
+   "nat": 450,
+   "hum": 450,
+   "ling": 450,
+   "mat": 450
+  }
+ },
+ "CINCIAS BIOLGICAS LICENCIATURA|Recife": {
+  "curso": "CIÊNCIAS BIOLÓGICAS – LICENCIATURA",
+  "campus": "Recife",
+  "pesos": {
+   "red": 3.0,
+   "nat": 3.0,
+   "hum": 1.0,
+   "ling": 1.0,
+   "mat": 2.0
+  },
+  "minimas": {
+   "red": 300,
+   "nat": 300,
+   "hum": 300,
+   "ling": 300,
+   "mat": 300
+  }
+ },
+ "CINCIAS CONTBEIS|Recife": {
+  "curso": "CIÊNCIAS CONTÁBEIS",
+  "campus": "Recife",
+  "pesos": {
+   "red": 3.0,
+   "nat": 1.0,
+   "hum": 1.5,
+   "ling": 1.5,
+   "mat": 3.0
+  },
+  "minimas": {
+   "red": 550,
+   "nat": 500,
+   "hum": 550,
+   "ling": 550,
+   "mat": 550
+  }
+ },
+ "CINCIA DA|Recife": {
+  "curso": "CIÊNCIA DA",
+  "campus": "Recife",
+  "pesos": {
+   "red": 2.0,
+   "nat": 1.0,
+   "hum": 1.0,
+   "ling": 2.0,
+   "mat": 4.0
+  },
+  "minimas": {
+   "red": 500,
+   "nat": 400,
+   "hum": 400,
+   "ling": 500,
+   "mat": 550
+  }
+ },
+ "CINCIAS ECONMICAS|Recife": {
+  "curso": "CIÊNCIAS ECONÔMICAS",
+  "campus": "Recife",
+  "pesos": {
+   "red": 1.0,
+   "nat": 1.0,
+   "hum": 2.0,
+   "ling": 2.0,
+   "mat": 4.0
+  },
+  "minimas": {
+   "red": 400,
+   "nat": 300,
+   "hum": 300,
+   "ling": 300,
+   "mat": 400
+  }
+ },
+ "CINCIA POLTICA|Recife": {
+  "curso": "CIÊNCIA POLÍTICA",
+  "campus": "Recife",
+  "pesos": {
+   "red": 1.0,
+   "nat": 1.0,
+   "hum": 3.0,
+   "ling": 3.0,
+   "mat": 2.0
+  },
+  "minimas": {
+   "red": 400,
+   "nat": 350,
+   "hum": 350,
+   "ling": 350,
+   "mat": 350
+  }
+ },
+ "CINCIAS SOCIAIS BACHARELADO|Recife": {
+  "curso": "CIÊNCIAS SOCIAIS – BACHARELADO",
+  "campus": "Recife",
+  "pesos": {
+   "red": 3.0,
+   "nat": 1.0,
+   "hum": 3.0,
+   "ling": 2.0,
+   "mat": 1.0
+  },
+  "minimas": {
+   "red": 300,
+   "nat": 100,
+   "hum": 300,
+   "ling": 300,
+   "mat": 100
+  }
+ },
+ "CINCIAS SOCIAIS LICENCIATURA|Recife": {
+  "curso": "CIÊNCIAS SOCIAIS – LICENCIATURA",
+  "campus": "Recife",
+  "pesos": {
+   "red": 3.0,
+   "nat": 1.0,
+   "hum": 3.0,
+   "ling": 2.0,
+   "mat": 1.0
+  },
+  "minimas": {
+   "red": 300,
+   "nat": 100,
+   "hum": 300,
+   "ling": 300,
+   "mat": 100
+  }
+ },
+ "CINEMA E AUDIOVISUAL|Recife": {
+  "curso": "CINEMA E AUDIOVISUAL",
+  "campus": "Recife",
+  "pesos": {
+   "red": 3.0,
+   "nat": 1.0,
+   "hum": 2.0,
+   "ling": 3.0,
+   "mat": 1.0
+  },
+  "minimas": {
+   "red": 250,
+   "nat": 100,
+   "hum": 100,
+   "ling": 100,
+   "mat": 100
+  }
+ },
+ "DANA|Recife": {
+  "curso": "DANÇA",
+  "campus": "Recife",
+  "pesos": {
+   "red": 1.0,
+   "nat": 1.0,
+   "hum": 1.0,
+   "ling": 1.0,
+   "mat": 1.0
+  },
+  "minimas": {
+   "red": 400,
+   "nat": 300,
+   "hum": 400,
+   "ling": 400,
+   "mat": 300
+  }
+ },
+ "DESIGN|Recife": {
+  "curso": "DESIGN",
+  "campus": "Recife",
+  "pesos": {
+   "red": 2.5,
+   "nat": 1.0,
+   "hum": 2.5,
+   "ling": 2.5,
+   "mat": 1.5
+  },
+  "minimas": {
+   "red": 450,
+   "nat": 400,
+   "hum": 400,
+   "ling": 400,
+   "mat": 400
+  }
+ },
+ "DIREITO|Recife": {
+  "curso": "DIREITO",
+  "campus": "Recife",
+  "pesos": {
+   "red": 3.0,
+   "nat": 1.0,
+   "hum": 2.0,
+   "ling": 3.0,
+   "mat": 1.0
+  },
+  "minimas": {
+   "red": 600,
+   "nat": 400,
+   "hum": 500,
+   "ling": 550,
+   "mat": 400
+  }
+ },
+ "EDUCAO FSICA BACHARELADO|Recife": {
+  "curso": "EDUCAÇÃO FÍSICA – BACHARELADO",
+  "campus": "Recife",
+  "pesos": {
+   "red": 2.5,
+   "nat": 2.5,
+   "hum": 1.5,
+   "ling": 2.0,
+   "mat": 1.5
+  },
+  "minimas": {
+   "red": 400,
+   "nat": 400,
+   "hum": 400,
+   "ling": 400,
+   "mat": 400
+  }
+ },
+ "EDUCAO FSICA LICENCIATURA|Recife": {
+  "curso": "EDUCAÇÃO FÍSICA - LICENCIATURA",
+  "campus": "Recife",
+  "pesos": {
+   "red": 2.0,
+   "nat": 2.0,
+   "hum": 3.0,
+   "ling": 2.0,
+   "mat": 1.0
+  },
+  "minimas": {
+   "red": 300,
+   "nat": 300,
+   "hum": 300,
+   "ling": 300,
+   "mat": 250
+  }
+ },
+ "ENFERMAGEM|Recife": {
+  "curso": "ENFERMAGEM",
+  "campus": "Recife",
+  "pesos": {
+   "red": 3.0,
+   "nat": 2.5,
+   "hum": 1.0,
+   "ling": 2.0,
+   "mat": 1.5
+  },
+  "minimas": {
+   "red": 500,
+   "nat": 400,
+   "hum": 300,
+   "ling": 400,
+   "mat": 350
+  }
+ },
+ "ENGENHARIA BIOMDICA|Recife": {
+  "curso": "ENGENHARIA BIOMÉDICA",
+  "campus": "Recife",
+  "pesos": {
+   "red": 2.0,
+   "nat": 2.0,
+   "hum": 1.0,
+   "ling": 2.0,
+   "mat": 3.0
+  },
+  "minimas": {
+   "red": 250,
+   "nat": 100,
+   "hum": 100,
+   "ling": 100,
+   "mat": 100
+  }
+ },
+ "ENGENHARIA AGRIMENSURA|Recife": {
+  "curso": "ENGENHARIA AGRIMENSURA",
+  "campus": "Recife",
+  "pesos": {
+   "red": 1.5,
+   "nat": 3.0,
+   "hum": 1.0,
+   "ling": 1.0,
+   "mat": 3.5
+  },
+  "minimas": {
+   "red": 500,
+   "nat": 500,
+   "hum": 400,
+   "ling": 400,
+   "mat": 550
+  }
+ },
+ "ENGENHARIA CIVIL|Recife": {
+  "curso": "ENGENHARIA CIVIL",
+  "campus": "Recife",
+  "pesos": {
+   "red": 1.5,
+   "nat": 2.0,
+   "hum": 1.0,
+   "ling": 2.0,
+   "mat": 3.5
+  },
+  "minimas": {
+   "red": 500,
+   "nat": 500,
+   "hum": 300,
+   "ling": 300,
+   "mat": 500
+  }
+ },
+ "ENGENHARIA DA COMPUTAO|Recife": {
+  "curso": "ENGENHARIA DA COMPUTAÇÃO",
+  "campus": "Recife",
+  "pesos": {
+   "red": 2.0,
+   "nat": 2.0,
+   "hum": 1.0,
+   "ling": 1.0,
+   "mat": 4.0
+  },
+  "minimas": {
+   "red": 500,
+   "nat": 500,
+   "hum": 400,
+   "ling": 400,
+   "mat": 550
+  }
+ },
+ "ENGENHARIA DE ALIMENTOS|Recife": {
+  "curso": "ENGENHARIA DE ALIMENTOS",
+  "campus": "Recife",
+  "pesos": {
+   "red": 2.0,
+   "nat": 3.0,
+   "hum": 1.0,
+   "ling": 1.0,
+   "mat": 3.0
+  },
+  "minimas": {
+   "red": 550,
+   "nat": 500,
+   "hum": 400,
+   "ling": 400,
+   "mat": 550
+  }
+ },
+ "ENGENHARIA DE|Recife": {
+  "curso": "ENGENHARIA DE",
+  "campus": "Recife",
+  "pesos": {
+   "red": 2.5,
+   "nat": 1.5,
+   "hum": 1.0,
+   "ling": 1.0,
+   "mat": 4.0
+  },
+  "minimas": {
+   "red": 550,
+   "nat": 500,
+   "hum": 400,
+   "ling": 400,
+   "mat": 550
+  }
+ },
+ "ENGENHARIA DE ENERGIA|Recife": {
+  "curso": "ENGENHARIA DE ENERGIA",
+  "campus": "Recife",
+  "pesos": {
+   "red": 1.5,
+   "nat": 3.0,
+   "hum": 1.0,
+   "ling": 1.0,
+   "mat": 3.5
+  },
+  "minimas": {
+   "red": 550,
+   "nat": 500,
+   "hum": 400,
+   "ling": 400,
+   "mat": 550
+  }
+ },
+ "ENGENHARIA DE MATERIAIS|Recife": {
+  "curso": "ENGENHARIA DE MATERIAIS",
+  "campus": "Recife",
+  "pesos": {
+   "red": 1.5,
+   "nat": 3.0,
+   "hum": 1.0,
+   "ling": 1.0,
+   "mat": 3.5
+  },
+  "minimas": {
+   "red": 550,
+   "nat": 500,
+   "hum": 400,
+   "ling": 400,
+   "mat": 550
+  }
+ },
+ "ENGENHARIA DE MINAS MATEMTICA E SUAS TECNOLOGIAS 35 400 ENGENHARIA DE PRODUO|Recife": {
+  "curso": "ENGENHARIA DE MINAS Matemática e suas Tecnologias 3,5 400 ENGENHARIA DE PRODUÇÃO",
+  "campus": "Recife",
+  "pesos": {
+   "red": 2.0,
+   "nat": 2.0,
+   "hum": 1.0,
+   "ling": 1.0,
+   "mat": 4.0
+  },
+  "minimas": {
+   "red": 500,
+   "nat": 500,
+   "hum": 500,
+   "ling": 500,
+   "mat": 500
+  }
+ },
+ "ENGENHARIA DE TELECOMUNICAES|Recife": {
+  "curso": "ENGENHARIA DE TELECOMUNICAÇÕES",
+  "campus": "Recife",
+  "pesos": {
+   "red": 1.5,
+   "nat": 3.0,
+   "hum": 1.0,
+   "ling": 1.0,
+   "mat": 3.5
+  },
+  "minimas": {
+   "red": 550,
+   "nat": 500,
+   "hum": 400,
+   "ling": 400,
+   "mat": 550
+  }
+ },
+ "ENGENHARIA ELTRICA|Recife": {
+  "curso": "ENGENHARIA ELÉTRICA",
+  "campus": "Recife",
+  "pesos": {
+   "red": 2.5,
+   "nat": 2.0,
+   "hum": 1.0,
+   "ling": 1.0,
+   "mat": 3.5
+  },
+  "minimas": {
+   "red": 550,
+   "nat": 500,
+   "hum": 400,
+   "ling": 400,
+   "mat": 550
+  }
+ },
+ "ENGENHARIA|Recife": {
+  "curso": "ENGENHARIA",
+  "campus": "Recife",
+  "pesos": {
+   "red": 1.5,
+   "nat": 3.0,
+   "hum": 1.0,
+   "ling": 1.0,
+   "mat": 3.5
+  },
+  "minimas": {
+   "red": 600,
+   "nat": 600,
+   "hum": 400,
+   "ling": 400,
+   "mat": 600
+  }
+ },
+ "ENGENHARIA MECNICA|Recife": {
+  "curso": "ENGENHARIA MECÂNICA",
+  "campus": "Recife",
+  "pesos": {
+   "red": 1.5,
+   "nat": 3.0,
+   "hum": 1.0,
+   "ling": 1.0,
+   "mat": 3.5
+  },
+  "minimas": {
+   "red": 550,
+   "nat": 500,
+   "hum": 400,
+   "ling": 400,
+   "mat": 550
+  }
+ },
+ "ENGENHARIA NAVAL|Recife": {
+  "curso": "ENGENHARIA NAVAL",
+  "campus": "Recife",
+  "pesos": {
+   "red": 1.5,
+   "nat": 3.0,
+   "hum": 1.0,
+   "ling": 1.0,
+   "mat": 3.5
+  },
+  "minimas": {
+   "red": 550,
+   "nat": 500,
+   "hum": 400,
+   "ling": 400,
+   "mat": 550
+  }
+ },
+ "ENGENHARIA QUMICA|Recife": {
+  "curso": "ENGENHARIA QUÍMICA",
+  "campus": "Recife",
+  "pesos": {
+   "red": 1.5,
+   "nat": 3.0,
+   "hum": 1.0,
+   "ling": 1.0,
+   "mat": 3.5
+  },
+  "minimas": {
+   "red": 550,
+   "nat": 500,
+   "hum": 400,
+   "ling": 400,
+   "mat": 550
+  }
+ },
+ "ESTATSTICA|Recife": {
+  "curso": "ESTATÍSTICA",
+  "campus": "Recife",
+  "pesos": {
+   "red": 1.5,
+   "nat": 3.0,
+   "hum": 1.0,
+   "ling": 1.5,
+   "mat": 3.0
+  },
+  "minimas": {
+   "red": 300,
+   "nat": 250,
+   "hum": 250,
+   "ling": 250,
+   "mat": 350
+  }
+ },
+ "ESTUDOS DE MDIA|Recife": {
+  "curso": "ESTUDOS DE MÍDIA",
+  "campus": "Recife",
+  "pesos": {
+   "red": 3.0,
+   "mat": 1.0,
+   "ling": 2.5,
+   "hum": 2.5,
+   "nat": 1.0
+  },
+  "minimas": {
+   "red": 250,
+   "mat": 100,
+   "ling": 100,
+   "hum": 100,
+   "nat": 100
+  }
+ },
+ "EXPRESSO GRFICA|Recife": {
+  "curso": "EXPRESSÃO GRÁFICA",
+  "campus": "Recife",
+  "pesos": {
+   "red": 2.0,
+   "nat": 1.0,
+   "hum": 2.0,
+   "ling": 2.0,
+   "mat": 3.0
+  },
+  "minimas": {
+   "red": 250,
+   "nat": 100,
+   "hum": 100,
+   "ling": 100,
+   "mat": 100
+  }
+ },
+ "FARMCIA|Recife": {
+  "curso": "FARMÁCIA",
+  "campus": "Recife",
+  "pesos": {
+   "red": 2.5,
+   "nat": 3.0,
+   "hum": 1.0,
+   "ling": 1.5,
+   "mat": 2.0
+  },
+  "minimas": {
+   "red": 400,
+   "nat": 300,
+   "hum": 250,
+   "ling": 250,
+   "mat": 300
+  }
+ },
+ "FILOSOFIA BACHARELADO|Recife": {
+  "curso": "FILOSOFIA - BACHARELADO",
+  "campus": "Recife",
+  "pesos": {
+   "red": 3.0,
+   "nat": 1.0,
+   "hum": 3.0,
+   "ling": 2.0,
+   "mat": 1.0
+  },
+  "minimas": {
+   "red": 350,
+   "nat": 200,
+   "hum": 350,
+   "ling": 300,
+   "mat": 200
+  }
+ },
+ "FILOSOFIA LICENCIATURA|Recife": {
+  "curso": "FILOSOFIA - LICENCIATURA",
+  "campus": "Recife",
+  "pesos": {
+   "red": 2.0,
+   "nat": 2.0,
+   "hum": 3.0,
+   "ling": 2.0,
+   "mat": 1.0
+  },
+  "minimas": {
+   "red": 250,
+   "nat": 100,
+   "hum": 100,
+   "ling": 100,
+   "mat": 100
+  }
+ },
+ "FSICA BACHARELADO|Recife": {
+  "curso": "FÍSICA - BACHARELADO",
+  "campus": "Recife",
+  "pesos": {
+   "red": 2.0,
+   "nat": 2.0,
+   "hum": 1.0,
+   "ling": 1.0,
+   "mat": 4.0
+  },
+  "minimas": {
+   "red": 500,
+   "nat": 500,
+   "hum": 450,
+   "ling": 450,
+   "mat": 550
+  }
+ },
+ "FSICA LICENCIATURA|Recife": {
+  "curso": "FÍSICA - LICENCIATURA",
+  "campus": "Recife",
+  "pesos": {
+   "red": 2.0,
+   "nat": 2.0,
+   "hum": 1.0,
+   "ling": 1.0,
+   "mat": 4.0
+  },
+  "minimas": {
+   "red": 400,
+   "nat": 400,
+   "hum": 400,
+   "ling": 400,
+   "mat": 400
+  }
+ },
+ "FISIOTERAPIA|Recife": {
+  "curso": "FISIOTERAPIA",
+  "campus": "Recife",
+  "pesos": {
+   "red": 3.0,
+   "nat": 3.0,
+   "hum": 1.0,
+   "ling": 2.0,
+   "mat": 1.0
+  },
+  "minimas": {
+   "red": 400,
+   "nat": 350,
+   "hum": 350,
+   "ling": 350,
+   "mat": 350
+  }
+ },
+ "FONOAUDIOLOGIA|Recife": {
+  "curso": "FONOAUDIOLOGIA",
+  "campus": "Recife",
+  "pesos": {
+   "red": 3.0,
+   "nat": 2.0,
+   "hum": 2.0,
+   "ling": 2.0,
+   "mat": 1.0
+  },
+  "minimas": {
+   "red": 400,
+   "nat": 350,
+   "hum": 300,
+   "ling": 400,
+   "mat": 300
+  }
+ },
+ "GEOGRAFIA BACHARELADO|Recife": {
+  "curso": "GEOGRAFIA – BACHARELADO",
+  "campus": "Recife",
+  "pesos": {
+   "red": 3.0,
+   "nat": 1.0,
+   "hum": 3.0,
+   "ling": 2.0,
+   "mat": 1.0
+  },
+  "minimas": {
+   "red": 350,
+   "nat": 250,
+   "hum": 350,
+   "ling": 200,
+   "mat": 150
+  }
+ },
+ "GEOGRAFIA LICENCIATURA|Recife": {
+  "curso": "GEOGRAFIA – LICENCIATURA",
+  "campus": "Recife",
+  "pesos": {
+   "red": 3.0,
+   "nat": 1.0,
+   "hum": 3.0,
+   "ling": 2.0,
+   "mat": 1.0
+  },
+  "minimas": {
+   "red": 350,
+   "nat": 250,
+   "hum": 350,
+   "ling": 200,
+   "mat": 150
+  }
+ },
+ "GEOLOGIA|Recife": {
+  "curso": "GEOLOGIA",
+  "campus": "Recife",
+  "pesos": {
+   "red": 2.0,
+   "nat": 3.0,
+   "hum": 1.0,
+   "ling": 2.0,
+   "mat": 2.0
+  },
+  "minimas": {
+   "red": 250,
+   "nat": 100,
+   "hum": 100,
+   "ling": 100,
+   "mat": 100
+  }
+ },
+ "GESTO DA|Recife": {
+  "curso": "GESTÃO DA",
+  "campus": "Recife",
+  "pesos": {
+   "red": 3.5,
+   "nat": 1.0,
+   "hum": 2.5,
+   "ling": 2.0,
+   "mat": 1.0
+  },
+  "minimas": {
+   "red": 500,
+   "nat": 150,
+   "hum": 450,
+   "ling": 500,
+   "mat": 450
+  }
+ },
+ "HISTRIA BACHARELADO|Recife": {
+  "curso": "HISTÓRIA - BACHARELADO",
+  "campus": "Recife",
+  "pesos": {
+   "red": 3.0,
+   "nat": 1.0,
+   "hum": 3.0,
+   "ling": 2.0,
+   "mat": 1.0
+  },
+  "minimas": {
+   "red": 450,
+   "nat": 200,
+   "hum": 450,
+   "ling": 450,
+   "mat": 200
+  }
+ },
+ "HISTRIA LICENCIATURA|Recife": {
+  "curso": "HISTÓRIA - LICENCIATURA",
+  "campus": "Recife",
+  "pesos": {
+   "red": 3.0,
+   "nat": 1.0,
+   "hum": 3.0,
+   "ling": 2.0,
+   "mat": 1.0
+  },
+  "minimas": {
+   "red": 450,
+   "nat": 200,
+   "hum": 450,
+   "ling": 450,
+   "mat": 200
+  }
+ },
+ "HOTELARIA|Recife": {
+  "curso": "HOTELARIA",
+  "campus": "Recife",
+  "pesos": {
+   "red": 3.0,
+   "nat": 1.0,
+   "hum": 2.0,
+   "ling": 2.0,
+   "mat": 2.0
+  },
+  "minimas": {
+   "red": 400,
+   "nat": 200,
+   "hum": 400,
+   "ling": 400,
+   "mat": 300
+  }
+ },
+ "INTELIGNCIA ARTIFICIAL BACHARELADO|Recife": {
+  "curso": "INTELIGÊNCIA ARTIFICIAL - BACHARELADO",
+  "campus": "Recife",
+  "pesos": {
+   "red": 2.0,
+   "nat": 1.0,
+   "hum": 1.0,
+   "ling": 2.0,
+   "mat": 4.0
+  },
+  "minimas": {
+   "red": 500,
+   "nat": 400,
+   "hum": 400,
+   "ling": 500,
+   "mat": 550
+  }
+ },
+ "JORNALISMO|Recife": {
+  "curso": "JORNALISMO",
+  "campus": "Recife",
+  "pesos": {
+   "red": 3.0,
+   "nat": 1.0,
+   "hum": 2.5,
+   "ling": 2.5,
+   "mat": 1.0
+  },
+  "minimas": {
+   "red": 250,
+   "nat": 100,
+   "hum": 100,
+   "ling": 100,
+   "mat": 100
+  }
+ },
+ "LETRAS BACHARELADO|Recife": {
+  "curso": "LETRAS - BACHARELADO",
+  "campus": "Recife",
+  "pesos": {
+   "red": 2.5,
+   "nat": 1.0,
+   "hum": 2.5,
+   "ling": 3.0,
+   "mat": 1.0
+  },
+  "minimas": {
+   "red": 300,
+   "nat": 100,
+   "hum": 200,
+   "ling": 200,
+   "mat": 100
+  }
+ },
+ "LETRAS LICENCIATURA EM PORTUGUS|Recife": {
+  "curso": "LETRAS - LICENCIATURA EM PORTUGUÊS",
+  "campus": "Recife",
+  "pesos": {
+   "red": 2.0,
+   "nat": 1.5,
+   "hum": 2.0,
+   "ling": 2.5,
+   "mat": 2.0
+  },
+  "minimas": {
+   "red": 350,
+   "nat": 100,
+   "hum": 300,
+   "ling": 400,
+   "mat": 300
+  }
+ },
+ "LETRAS LICENCIATURA EM ESPANHOL MATEMTICA E SUAS TECNOLOGIAS 1 100|Recife": {
+  "curso": "LETRAS - LICENCIATURA EM ESPANHOL Matemática e suas Tecnologias 1 100",
+  "campus": "Recife",
+  "pesos": {
+   "red": 2.5,
+   "nat": 1.0,
+   "hum": 2.5,
+   "ling": 3.0,
+   "mat": 1.0
+  },
+  "minimas": {
+   "red": 300,
+   "nat": 100,
+   "hum": 200,
+   "ling": 200,
+   "mat": 100
+  }
+ },
+ "LETRAS LICENCIATURA|Recife": {
+  "curso": "LETRAS - LICENCIATURA",
+  "campus": "Recife",
+  "pesos": {
+   "red": 2.5,
+   "nat": 1.0,
+   "hum": 2.5,
+   "ling": 3.0,
+   "mat": 1.0
+  },
+  "minimas": {
+   "red": 300,
+   "nat": 100,
+   "hum": 200,
+   "ling": 200,
+   "mat": 100
+  }
+ },
+ "MATEMTICA BACHARELADO|Recife": {
+  "curso": "MATEMÁTICA - BACHARELADO",
+  "campus": "Recife",
+  "pesos": {
+   "red": 2.0,
+   "nat": 1.5,
+   "hum": 1.0,
+   "ling": 1.0,
+   "mat": 4.5
+  },
+  "minimas": {
+   "red": 300,
+   "nat": 200,
+   "hum": 200,
+   "ling": 300,
+   "mat": 400
+  }
+ },
+ "MATEMTICA LICENCIATURA|Recife": {
+  "curso": "MATEMÁTICA – LICENCIATURA",
+  "campus": "Recife",
+  "pesos": {
+   "red": 2.0,
+   "nat": 1.5,
+   "hum": 1.0,
+   "ling": 1.5,
+   "mat": 4.0
+  },
+  "minimas": {
+   "red": 250,
+   "nat": 200,
+   "hum": 200,
+   "ling": 200,
+   "mat": 250
+  }
+ },
+ "MEDICINA|Recife": {
+  "curso": "MEDICINA",
+  "campus": "Recife",
+  "pesos": {
+   "red": 2.0,
+   "nat": 3.0,
+   "hum": 1.0,
+   "ling": 2.0,
+   "mat": 2.0
+  },
+  "minimas": {
+   "red": 600,
+   "nat": 600,
+   "hum": 600,
+   "ling": 600,
+   "mat": 600
+  }
+ },
+ "MUSEOLOGIA BACHARELADO|Recife": {
+  "curso": "MUSEOLOGIA - BACHARELADO",
+  "campus": "Recife",
+  "pesos": {
+   "red": 3.0,
+   "nat": 1.0,
+   "hum": 3.0,
+   "ling": 2.0,
+   "mat": 1.0
+  },
+  "minimas": {
+   "red": 400,
+   "nat": 200,
+   "hum": 300,
+   "ling": 300,
+   "mat": 200
+  }
+ },
+ "MSICA BACHARELADO|Recife": {
+  "curso": "MÚSICA - BACHARELADO",
+  "campus": "Recife",
+  "pesos": {
+   "red": 1.0,
+   "nat": 1.0,
+   "hum": 1.0,
+   "ling": 1.0,
+   "mat": 1.0
+  },
+  "minimas": {
+   "red": 400,
+   "nat": 250,
+   "hum": 250,
+   "ling": 250,
+   "mat": 250
+  }
+ },
+ "MSICA BACHARELADO INSTRUMENTO|Recife": {
+  "curso": "MÚSICA - BACHARELADO INSTRUMENTO",
+  "campus": "Recife",
+  "pesos": {
+   "red": 1.0,
+   "nat": 1.0,
+   "hum": 1.0,
+   "ling": 1.0,
+   "mat": 1.0
+  },
+  "minimas": {
+   "red": 400,
+   "nat": 250,
+   "hum": 250,
+   "ling": 250,
+   "mat": 250
+  }
+ },
+ "MSICA LICENCIATURA|Recife": {
+  "curso": "MÚSICA - LICENCIATURA",
+  "campus": "Recife",
+  "pesos": {
+   "red": 1.0,
+   "nat": 1.0,
+   "hum": 1.0,
+   "ling": 1.0,
+   "mat": 1.0
+  },
+  "minimas": {
+   "red": 400,
+   "nat": 250,
+   "hum": 250,
+   "ling": 250,
+   "mat": 250
+  }
+ },
+ "NUTRIO BACHARELADO|Recife": {
+  "curso": "NUTRIÇÃO – BACHARELADO",
+  "campus": "Recife",
+  "pesos": {
+   "red": 2.5,
+   "nat": 2.5,
+   "hum": 1.5,
+   "ling": 1.5,
+   "mat": 2.0
+  },
+  "minimas": {
+   "red": 450,
+   "nat": 400,
+   "hum": 400,
+   "ling": 400,
+   "mat": 400
+  }
+ },
+ "OCEANOGRAFIA BACHARELADO|Recife": {
+  "curso": "OCEANOGRAFIA – BACHARELADO",
+  "campus": "Recife",
+  "pesos": {
+   "red": 2.5,
+   "nat": 2.5,
+   "hum": 1.0,
+   "ling": 1.0,
+   "mat": 3.0
+  },
+  "minimas": {
+   "red": 500,
+   "nat": 400,
+   "hum": 400,
+   "ling": 400,
+   "mat": 500
+  }
+ },
+ "ODONTOLOGIA|Recife": {
+  "curso": "ODONTOLOGIA",
+  "campus": "Recife",
+  "pesos": {
+   "red": 3.0,
+   "nat": 3.0,
+   "hum": 1.5,
+   "ling": 1.5,
+   "mat": 1.0
+  },
+  "minimas": {
+   "red": 400,
+   "nat": 400,
+   "hum": 300,
+   "ling": 400,
+   "mat": 350
+  }
+ },
+ "PEDAGOGIA 400 CINCIAS HUMANAS E SUAS TECNOLOGIAS 20 LICENCIATURA|Recife": {
+  "curso": "PEDAGOGIA - 400 Ciências Humanas e suas Tecnologias 2,0 LICENCIATURA",
+  "campus": "Recife",
+  "pesos": {
+   "red": 2.5,
+   "nat": 2.0,
+   "ling": 2.5,
+   "mat": 1.5,
+   "hum": 3.0
+  },
+  "minimas": {
+   "red": 400,
+   "nat": 350,
+   "ling": 400,
+   "mat": 400,
+   "hum": 350
+  }
+ },
+ "PUBLICIDADE E|Recife": {
+  "curso": "PUBLICIDADE E",
+  "campus": "Recife",
+  "pesos": {
+   "ling": 1.5,
+   "mat": 1.0,
+   "red": 3.0,
+   "nat": 1.0,
+   "hum": 2.5
+  },
+  "minimas": {
+   "ling": 350,
+   "mat": 350,
+   "red": 400,
+   "nat": 100,
+   "hum": 300
+  }
+ },
+ "PROPAGANDA|Recife": {
+  "curso": "PROPAGANDA",
+  "campus": "Recife",
+  "pesos": {
+   "ling": 2.5,
+   "mat": 1.0,
+   "red": 2.0,
+   "nat": 3.0,
+   "hum": 1.0
+  },
+  "minimas": {
+   "ling": 350,
+   "mat": 100,
+   "red": 300,
+   "nat": 300,
+   "hum": 300
+  }
+ },
+ "QUMICA|Recife": {
+  "curso": "QUÍMICA",
+  "campus": "Recife",
+  "pesos": {
+   "ling": 1.0,
+   "mat": 3.0,
+   "red": 2.0,
+   "nat": 3.0,
+   "hum": 1.0
+  },
+  "minimas": {
+   "ling": 300,
+   "mat": 300,
+   "red": 400,
+   "nat": 300,
+   "hum": 300
+  }
+ },
+ "BACHARELADO QUMICA|Recife": {
+  "curso": "BACHARELADO QUÍMICA –",
+  "campus": "Recife",
+  "pesos": {
+   "ling": 2.0,
+   "mat": 2.0,
+   "red": 2.0,
+   "nat": 3.0,
+   "hum": 1.0
+  },
+  "minimas": {
+   "ling": 300,
+   "mat": 300,
+   "red": 400,
+   "nat": 300,
+   "hum": 300
+  }
+ },
+ "LICENCIATURA|Recife": {
+  "curso": "LICENCIATURA",
+  "campus": "Recife",
+  "pesos": {
+   "ling": 2.0,
+   "mat": 2.0,
+   "red": 3.0,
+   "nat": 1.0,
+   "hum": 2.0
+  },
+  "minimas": {
+   "ling": 300,
+   "mat": 300,
+   "red": 500,
+   "nat": 400,
+   "hum": 400
+  }
+ },
+ "SERVIO SOCIAL|Recife": {
+  "curso": "SERVIÇO SOCIAL",
+  "campus": "Recife",
+  "pesos": {
+   "ling": 2.5,
+   "mat": 1.5,
+   "red": 3.0,
+   "nat": 1.0,
+   "hum": 3.0
+  },
+  "minimas": {
+   "ling": 500,
+   "mat": 400,
+   "red": 400,
+   "nat": 100,
+   "hum": 300
+  }
+ },
+ "SISTEMAS DE|Recife": {
+  "curso": "SISTEMAS DE",
+  "campus": "Recife",
+  "pesos": {
+   "ling": 2.0,
+   "mat": 1.0,
+   "red": 3.0,
+   "nat": 1.0,
+   "hum": 1.0
+  },
+  "minimas": {
+   "ling": 200,
+   "mat": 100,
+   "red": 500,
+   "nat": 400,
+   "hum": 400
+  }
+ },
+ "TEATRO LICENCIATURA|Recife": {
+  "curso": "TEATRO – LICENCIATURA",
+  "campus": "Recife",
+  "pesos": {
+   "ling": 1.0,
+   "mat": 4.0,
+   "red": 4.0,
+   "nat": 1.0,
+   "hum": 2.0
+  },
+  "minimas": {
+   "ling": 400,
+   "mat": 550,
+   "red": 400,
+   "nat": 250,
+   "hum": 350
+  }
+ },
+ "TERAPIA OCUPACIONAL|Recife": {
+  "curso": "TERAPIA OCUPACIONAL",
+  "campus": "Recife",
+  "pesos": {
+   "ling": 2.0,
+   "mat": 1.0,
+   "red": 2.5,
+   "nat": 2.5,
+   "hum": 2.0
+  },
+  "minimas": {
+   "ling": 350,
+   "mat": 250,
+   "red": 300,
+   "nat": 300,
+   "hum": 300
+  }
+ },
+ "TURISMO|Recife": {
+  "curso": "TURISMO",
+  "campus": "Recife",
+  "pesos": {
+   "ling": 2.0,
+   "mat": 1.0,
+   "red": 3.0,
+   "nat": 1.0,
+   "hum": 2.0
+  },
+  "minimas": {
+   "ling": 300,
+   "mat": 300,
+   "red": 400,
+   "nat": 200,
+   "hum": 400
+  }
+ },
+ "ADMINISTRAO|Caruaru": {
+  "curso": "ADMINISTRAÇÃO",
+  "campus": "Caruaru",
+  "pesos": {
+   "red": 2.0,
+   "nat": 1.0,
+   "hum": 2.0,
+   "ling": 2.0,
+   "mat": 3.0
+  },
+  "minimas": {
+   "red": 400,
+   "nat": 200,
+   "hum": 400,
+   "ling": 400,
+   "mat": 400
+  }
+ },
+ "CINCIAS ECONMICAS|Caruaru": {
+  "curso": "CIÊNCIAS ECONÔMICAS",
+  "campus": "Caruaru",
+  "pesos": {
+   "red": 2.0,
+   "nat": 1.0,
+   "hum": 2.0,
+   "ling": 2.0,
+   "mat": 3.0
+  },
+  "minimas": {
+   "red": 300,
+   "nat": 100,
+   "hum": 300,
+   "ling": 300,
+   "mat": 300
+  }
+ },
+ "COMUNICAO SOCIAL|Caruaru": {
+  "curso": "COMUNICAÇÃO SOCIAL",
+  "campus": "Caruaru",
+  "pesos": {
+   "red": 3.0,
+   "nat": 1.0,
+   "hum": 2.0,
+   "ling": 3.0,
+   "mat": 1.0
+  },
+  "minimas": {
+   "red": 250,
+   "nat": 100,
+   "hum": 200,
+   "ling": 200,
+   "mat": 100
+  }
+ },
+ "450 REDAO 25|Caruaru": {
+  "curso": "450 Redação 2,5",
+  "campus": "Caruaru",
+  "pesos": {
+   "nat": 1.0,
+   "hum": 2.0,
+   "ling": 2.5,
+   "mat": 2.0,
+   "red": 1.5
+  },
+  "minimas": {
+   "nat": 350,
+   "hum": 400,
+   "ling": 400,
+   "mat": 400,
+   "red": 500
+  }
+ },
+ "ENGENHARIA CIVIL|Caruaru": {
+  "curso": "ENGENHARIA CIVIL",
+  "campus": "Caruaru",
+  "pesos": {
+   "nat": 2.0,
+   "hum": 1.0,
+   "ling": 2.0,
+   "mat": 3.5,
+   "red": 2.0
+  },
+  "minimas": {
+   "nat": 500,
+   "hum": 300,
+   "ling": 300,
+   "mat": 500,
+   "red": 500
+  }
+ },
+ "ENGENHARIA DE|Caruaru": {
+  "curso": "ENGENHARIA DE",
+  "campus": "Caruaru",
+  "pesos": {
+   "nat": 2.0,
+   "hum": 1.0,
+   "ling": 2.0,
+   "mat": 3.5,
+   "red": 2.0
+  },
+  "minimas": {
+   "nat": 500,
+   "hum": 300,
+   "ling": 300,
+   "mat": 500,
+   "red": 400
+  }
+ },
+ "FSICA LICENCIATURA|Caruaru": {
+  "curso": "FÍSICA - LICENCIATURA",
+  "campus": "Caruaru",
+  "pesos": {
+   "nat": 3.0,
+   "hum": 1.0,
+   "ling": 1.0,
+   "mat": 3.0,
+   "red": 2.0
+  },
+  "minimas": {
+   "nat": 400,
+   "hum": 300,
+   "ling": 300,
+   "mat": 400,
+   "red": 400
+  }
+ },
+ "INTERDISCIPLINAR EM|Caruaru": {
+  "curso": "INTERDISCIPLINAR EM",
+  "campus": "Caruaru",
+  "pesos": {
+   "mat": 3.0,
+   "ling": 1.5,
+   "hum": 1.0,
+   "nat": 2.5,
+   "red": 2.0
+  },
+  "minimas": {
+   "mat": 400,
+   "ling": 300,
+   "hum": 200,
+   "nat": 400,
+   "red": 250
+  }
+ },
+ "LICENCIATURA|Caruaru": {
+  "curso": "LICENCIATURA",
+  "campus": "Caruaru",
+  "pesos": {
+   "nat": 1.5,
+   "hum": 1.0,
+   "ling": 1.5,
+   "mat": 4.0,
+   "red": 2.5
+  },
+  "minimas": {
+   "nat": 200,
+   "hum": 200,
+   "ling": 200,
+   "mat": 250,
+   "red": 400
+  }
+ },
+ "MEDICINA|Caruaru": {
+  "curso": "MEDICINA",
+  "campus": "Caruaru",
+  "pesos": {
+   "nat": 2.5,
+   "hum": 2.0,
+   "ling": 1.5,
+   "mat": 1.5,
+   "red": 1.0
+  },
+  "minimas": {
+   "nat": 450,
+   "hum": 350,
+   "ling": 450,
+   "mat": 350,
+   "red": 200
+  }
+ },
+ "PEDAGOGIA LICENCIATURA|Caruaru": {
+  "curso": "PEDAGOGIA - LICENCIATURA",
+  "campus": "Caruaru",
+  "pesos": {
+   "nat": 2.0,
+   "hum": 2.0,
+   "ling": 2.5,
+   "mat": 2.5,
+   "red": 1.0
+  },
+  "minimas": {
+   "nat": 200,
+   "hum": 200,
+   "ling": 200,
+   "mat": 200,
+   "red": 500
+  }
+ },
+ "QUMICA LICENCIATURA|Caruaru": {
+  "curso": "QUÍMICA - LICENCIATURA",
+  "campus": "Caruaru",
+  "pesos": {
+   "nat": 3.0,
+   "hum": 2.0,
+   "ling": 1.0,
+   "mat": 3.0
+  },
+  "minimas": {
+   "nat": 300,
+   "hum": 200,
+   "ling": 200,
+   "mat": 300
+  }
+ },
+ "CINCIAS BIOLGICAS|Vitória": {
+  "curso": "CIÊNCIAS BIOLÓGICAS –",
+  "campus": "Vitória",
+  "pesos": {
+   "red": 2.5,
+   "nat": 2.5,
+   "hum": 1.5,
+   "ling": 2.0,
+   "mat": 1.5
+  },
+  "minimas": {
+   "red": 400,
+   "nat": 400,
+   "hum": 400,
+   "ling": 400,
+   "mat": 400
+  }
+ },
+ "EDUCAO FSICA BACHARELADO|Vitória": {
+  "curso": "EDUCAÇÃO FÍSICA - BACHARELADO",
+  "campus": "Vitória",
+  "pesos": {
+   "red": 2.0,
+   "nat": 2.5,
+   "hum": 1.5,
+   "ling": 2.5,
+   "mat": 1.5
+  },
+  "minimas": {
+   "red": 400,
+   "nat": 400,
+   "hum": 400,
+   "ling": 400,
+   "mat": 400
+  }
+ },
+ "EDUCAO FSICA LICENCIATURA|Vitória": {
+  "curso": "EDUCAÇÃO FÍSICA - LICENCIATURA",
+  "campus": "Vitória",
+  "pesos": {
+   "red": 2.0,
+   "nat": 2.5,
+   "hum": 1.5,
+   "ling": 2.5,
+   "mat": 1.5
+  },
+  "minimas": {
+   "red": 400,
+   "nat": 400,
+   "hum": 400,
+   "ling": 400,
+   "mat": 400
+  }
+ },
+ "ENFERMAGEM|Vitória": {
+  "curso": "ENFERMAGEM",
+  "campus": "Vitória",
+  "pesos": {
+   "red": 2.0,
+   "nat": 3.0,
+   "hum": 1.5,
+   "ling": 2.0,
+   "mat": 1.5
+  },
+  "minimas": {
+   "red": 400,
+   "nat": 400,
+   "hum": 400,
+   "ling": 400,
+   "mat": 400
+  }
+ },
+ "NUTRIO|Vitória": {
+  "curso": "NUTRIÇÃO",
+  "campus": "Vitória",
+  "pesos": {
+   "red": 1.0,
+   "nat": 3.0,
+   "hum": 1.5,
+   "ling": 2.0,
+   "mat": 2.5
+  },
+  "minimas": {
+   "red": 400,
+   "nat": 400,
+   "hum": 400,
+   "ling": 400,
+   "mat": 400
+  }
+ },
+ "SADE COLETIVA|Vitória": {
+  "curso": "SAÚDE COLETIVA",
+  "campus": "Vitória",
+  "pesos": {
+   "red": 1.5,
+   "nat": 2.0,
+   "hum": 2.0,
+   "ling": 2.5,
+   "mat": 2.0
+  },
+  "minimas": {
+   "red": 400,
+   "nat": 400,
+   "hum": 400,
+   "ling": 400,
+   "mat": 400
+  }
+ },
+ "HISTRIA|Sertânia": {
+  "curso": "HISTÓRIA –",
+  "campus": "Sertânia",
+  "pesos": {
+   "red": 3.0,
+   "nat": 1.0,
+   "hum": 3.0,
+   "ling": 2.0,
+   "mat": 1.0
+  },
+  "minimas": {
+   "red": 400,
+   "nat": 250,
+   "hum": 300,
+   "ling": 300,
+   "mat": 250
+  }
+ },
+ "GESTO PBLICA BACHARELADO|Sertânia": {
+  "curso": "GESTÃO PÚBLICA - BACHARELADO",
+  "campus": "Sertânia",
+  "pesos": {
+   "red": 3.0,
+   "nat": 1.0,
+   "hum": 2.0,
+   "ling": 2.0,
+   "mat": 2.0
+  },
+  "minimas": {
+   "red": 400,
+   "nat": 250,
+   "hum": 300,
+   "ling": 300,
+   "mat": 250
+  }
+ },
+ "ENGENHARIA DE RECURSOS HDRICOS DO MEIO AMBIENTE|Sertânia": {
+  "curso": "ENGENHARIA DE RECURSOS HÍDRICOS DO MEIO AMBIENTE",
+  "campus": "Sertânia",
+  "pesos": {
+   "red": 2.0,
+   "nat": 2.5,
+   "hum": 1.5,
+   "ling": 1.0,
+   "mat": 3.0
+  },
+  "minimas": {
+   "red": 400,
+   "nat": 300,
+   "hum": 250,
+   "ling": 250,
+   "mat": 300
+  }
+ },
+ "ENGENHARIA DE|Sertânia": {
+  "curso": "ENGENHARIA DE",
+  "campus": "Sertânia",
+  "pesos": {
+   "red": 2.0,
+   "nat": 2.5,
+   "hum": 1.5,
+   "ling": 1.0,
+   "mat": 3.0
+  },
+  "minimas": {
+   "red": 400,
+   "nat": 300,
+   "hum": 250,
+   "ling": 250,
+   "mat": 300
+  }
+ },
+ "MEDICINA VETERINRIA|Sertânia": {
+  "curso": "MEDICINA VETERINÁRIA",
+  "campus": "Sertânia",
+  "pesos": {
+   "red": 2.0,
+   "nat": 2.5,
+   "hum": 1.0,
+   "ling": 2.0,
+   "mat": 1.5
+  },
+  "minimas": {
+   "red": 400,
+   "nat": 300,
+   "hum": 250,
+   "ling": 250,
+   "mat": 250
+  }
+ }
+}
