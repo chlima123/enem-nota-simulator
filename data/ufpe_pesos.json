@@ -1,5 +1,5 @@
 {
- "ADMINISTRAO|Recife": {
+ "ADMINISTRACAO|Recife": {
   "curso": "ADMINISTRAÇÃO",
   "campus": "Recife",
   "pesos": {
@@ -15,7 +15,9 @@
    "hum": 500,
    "ling": 500,
    "mat": 500
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
  "ARQUEOLOGIA|Recife": {
   "curso": "ARQUEOLOGIA",
@@ -33,9 +35,11 @@
    "hum": 300,
    "ling": 250,
    "mat": 200
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "ARQUITETURA E URBANISMO|Recife": {
+ "ARQUITETURA_E_URBANISMO|Recife": {
   "curso": "ARQUITETURA E URBANISMO",
   "campus": "Recife",
   "pesos": {
@@ -51,10 +55,12 @@
    "hum": 500,
    "ling": 350,
    "mat": 350
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "ARTES VISUAIS|Recife": {
-  "curso": "ARTES VISUAIS –",
+ "ARTES_VISUAIS_LICENCIATURA|Recife": {
+  "curso": "ARTES VISUAIS – LICENCIATURA",
   "campus": "Recife",
   "pesos": {
    "red": 4.0,
@@ -69,9 +75,11 @@
    "hum": 350,
    "ling": 350,
    "mat": 250
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "ARTES VISUAIS BACHARELADO|Recife": {
+ "ARTES_VISUAIS_BACHARELADO|Recife": {
   "curso": "ARTES VISUAIS – BACHARELADO",
   "campus": "Recife",
   "pesos": {
@@ -87,7 +95,9 @@
    "hum": 350,
    "ling": 350,
    "mat": 250
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
  "BIBLIOTECONOMIA|Recife": {
   "curso": "BIBLIOTECONOMIA",
@@ -105,7 +115,9 @@
    "hum": 500,
    "ling": 500,
    "mat": 150
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
  "BIOMEDICINA|Recife": {
   "curso": "BIOMEDICINA",
@@ -123,9 +135,11 @@
    "hum": 400,
    "ling": 450,
    "mat": 350
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "CINCIAS ATUARIAIS|Recife": {
+ "CIENCIAS_ATUARIAIS|Recife": {
   "curso": "CIÊNCIAS ATUARIAIS",
   "campus": "Recife",
   "pesos": {
@@ -141,10 +155,12 @@
    "hum": 300,
    "ling": 300,
    "mat": 300
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "CINCIAS BIOLGICAS|Recife": {
-  "curso": "CIÊNCIAS BIOLÓGICAS –",
+ "CIENCIAS_BIOLOGICAS_BACHARELADO|Recife": {
+  "curso": "CIÊNCIAS BIOLÓGICAS – BACHARELADO",
   "campus": "Recife",
   "pesos": {
    "red": 2.5,
@@ -159,10 +175,12 @@
    "hum": 400,
    "ling": 450,
    "mat": 350
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "CINCIAS BIOLGICAS NFASE EM CINCIAS AMBIENTAIS|Recife": {
-  "curso": "CIÊNCIAS BIOLÓGICAS / ÊNFASE EM CIÊNCIAS AMBIENTAIS –",
+ "CIENCIAS_BIOLOGICAS_ENFASE_EM_CIENCIAS_AMBIENTAIS_BACHARELADO|Recife": {
+  "curso": "CIÊNCIAS BIOLÓGICAS / ÊNFASE EM CIÊNCIAS AMBIENTAIS – BACHARELADO",
   "campus": "Recife",
   "pesos": {
    "red": 3.0,
@@ -177,9 +195,11 @@
    "hum": 450,
    "ling": 450,
    "mat": 450
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "CINCIAS BIOLGICAS LICENCIATURA|Recife": {
+ "CIENCIAS_BIOLOGICAS_LICENCIATURA|Recife": {
   "curso": "CIÊNCIAS BIOLÓGICAS – LICENCIATURA",
   "campus": "Recife",
   "pesos": {
@@ -195,9 +215,11 @@
    "hum": 300,
    "ling": 300,
    "mat": 300
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "CINCIAS CONTBEIS|Recife": {
+ "CIENCIAS_CONTABEIS|Recife": {
   "curso": "CIÊNCIAS CONTÁBEIS",
   "campus": "Recife",
   "pesos": {
@@ -213,10 +235,12 @@
    "hum": 550,
    "ling": 550,
    "mat": 550
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "CINCIA DA|Recife": {
-  "curso": "CIÊNCIA DA",
+ "CIENCIA_DA_COMPUTACAO|Recife": {
+  "curso": "CIÊNCIA DA COMPUTAÇÃO",
   "campus": "Recife",
   "pesos": {
    "red": 2.0,
@@ -231,9 +255,11 @@
    "hum": 400,
    "ling": 500,
    "mat": 550
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "CINCIAS ECONMICAS|Recife": {
+ "CIENCIAS_ECONOMICAS|Recife": {
   "curso": "CIÊNCIAS ECONÔMICAS",
   "campus": "Recife",
   "pesos": {
@@ -249,9 +275,11 @@
    "hum": 300,
    "ling": 300,
    "mat": 400
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "CINCIA POLTICA|Recife": {
+ "CIENCIA_POLITICA|Recife": {
   "curso": "CIÊNCIA POLÍTICA",
   "campus": "Recife",
   "pesos": {
@@ -267,9 +295,11 @@
    "hum": 350,
    "ling": 350,
    "mat": 350
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "CINCIAS SOCIAIS BACHARELADO|Recife": {
+ "CIENCIAS_SOCIAIS_BACHARELADO|Recife": {
   "curso": "CIÊNCIAS SOCIAIS – BACHARELADO",
   "campus": "Recife",
   "pesos": {
@@ -285,9 +315,11 @@
    "hum": 300,
    "ling": 300,
    "mat": 100
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "CINCIAS SOCIAIS LICENCIATURA|Recife": {
+ "CIENCIAS_SOCIAIS_LICENCIATURA|Recife": {
   "curso": "CIÊNCIAS SOCIAIS – LICENCIATURA",
   "campus": "Recife",
   "pesos": {
@@ -303,9 +335,11 @@
    "hum": 300,
    "ling": 300,
    "mat": 100
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "CINEMA E AUDIOVISUAL|Recife": {
+ "CINEMA_E_AUDIOVISUAL|Recife": {
   "curso": "CINEMA E AUDIOVISUAL",
   "campus": "Recife",
   "pesos": {
@@ -321,9 +355,11 @@
    "hum": 100,
    "ling": 100,
    "mat": 100
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "DANA|Recife": {
+ "DANCA|Recife": {
   "curso": "DANÇA",
   "campus": "Recife",
   "pesos": {
@@ -339,7 +375,9 @@
    "hum": 400,
    "ling": 400,
    "mat": 300
-  }
+  },
+  "resolucao_especifica": true,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
  "DESIGN|Recife": {
   "curso": "DESIGN",
@@ -357,7 +395,9 @@
    "hum": 400,
    "ling": 400,
    "mat": 400
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
  "DIREITO|Recife": {
   "curso": "DIREITO",
@@ -375,9 +415,11 @@
    "hum": 500,
    "ling": 550,
    "mat": 400
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "EDUCAO FSICA BACHARELADO|Recife": {
+ "EDUCACAO_FISICA_BACHARELADO|Recife": {
   "curso": "EDUCAÇÃO FÍSICA – BACHARELADO",
   "campus": "Recife",
   "pesos": {
@@ -393,9 +435,11 @@
    "hum": 400,
    "ling": 400,
    "mat": 400
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "EDUCAO FSICA LICENCIATURA|Recife": {
+ "EDUCACAO_FISICA_LICENCIATURA|Recife": {
   "curso": "EDUCAÇÃO FÍSICA - LICENCIATURA",
   "campus": "Recife",
   "pesos": {
@@ -411,7 +455,9 @@
    "hum": 300,
    "ling": 300,
    "mat": 250
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
  "ENFERMAGEM|Recife": {
   "curso": "ENFERMAGEM",
@@ -429,9 +475,11 @@
    "hum": 300,
    "ling": 400,
    "mat": 350
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "ENGENHARIA BIOMDICA|Recife": {
+ "ENGENHARIA_BIOMEDICA|Recife": {
   "curso": "ENGENHARIA BIOMÉDICA",
   "campus": "Recife",
   "pesos": {
@@ -447,10 +495,12 @@
    "hum": 100,
    "ling": 100,
    "mat": 100
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "ENGENHARIA AGRIMENSURA|Recife": {
-  "curso": "ENGENHARIA AGRIMENSURA",
+ "ENGENHARIA_CARTOGRAFICA_E_DE_AGRIMENSURA|Recife": {
+  "curso": "ENGENHARIA CARTOGRÁFICA E DE AGRIMENSURA",
   "campus": "Recife",
   "pesos": {
    "red": 1.5,
@@ -465,9 +515,11 @@
    "hum": 400,
    "ling": 400,
    "mat": 550
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "ENGENHARIA CIVIL|Recife": {
+ "ENGENHARIA_CIVIL|Recife": {
   "curso": "ENGENHARIA CIVIL",
   "campus": "Recife",
   "pesos": {
@@ -483,9 +535,11 @@
    "hum": 300,
    "ling": 300,
    "mat": 500
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "ENGENHARIA DA COMPUTAO|Recife": {
+ "ENGENHARIA_DA_COMPUTACAO|Recife": {
   "curso": "ENGENHARIA DA COMPUTAÇÃO",
   "campus": "Recife",
   "pesos": {
@@ -501,9 +555,11 @@
    "hum": 400,
    "ling": 400,
    "mat": 550
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "ENGENHARIA DE ALIMENTOS|Recife": {
+ "ENGENHARIA_DE_ALIMENTOS|Recife": {
   "curso": "ENGENHARIA DE ALIMENTOS",
   "campus": "Recife",
   "pesos": {
@@ -519,10 +575,12 @@
    "hum": 400,
    "ling": 400,
    "mat": 550
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "ENGENHARIA DE|Recife": {
-  "curso": "ENGENHARIA DE",
+ "ENGENHARIA_DE_CONTROLE_E_AUTOMACAO|Recife": {
+  "curso": "ENGENHARIA DE CONTROLE E AUTOMAÇÃO",
   "campus": "Recife",
   "pesos": {
    "red": 2.5,
@@ -537,9 +595,11 @@
    "hum": 400,
    "ling": 400,
    "mat": 550
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "ENGENHARIA DE ENERGIA|Recife": {
+ "ENGENHARIA_DE_ENERGIA|Recife": {
   "curso": "ENGENHARIA DE ENERGIA",
   "campus": "Recife",
   "pesos": {
@@ -555,9 +615,11 @@
    "hum": 400,
    "ling": 400,
    "mat": 550
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "ENGENHARIA DE MATERIAIS|Recife": {
+ "ENGENHARIA_DE_MATERIAIS|Recife": {
   "curso": "ENGENHARIA DE MATERIAIS",
   "campus": "Recife",
   "pesos": {
@@ -573,10 +635,32 @@
    "hum": 400,
    "ling": 400,
    "mat": 550
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "ENGENHARIA DE MINAS MATEMTICA E SUAS TECNOLOGIAS 35 400 ENGENHARIA DE PRODUO|Recife": {
-  "curso": "ENGENHARIA DE MINAS Matemática e suas Tecnologias 3,5 400 ENGENHARIA DE PRODUÇÃO",
+ "ENGENHARIA_DE_MINAS|Recife": {
+  "curso": "ENGENHARIA DE MINAS",
+  "campus": "Recife",
+  "pesos": {
+   "red": 1.5,
+   "nat": 3.0,
+   "hum": 1.0,
+   "ling": 1.0,
+   "mat": 3.5
+  },
+  "minimas": {
+   "red": 400,
+   "nat": 400,
+   "hum": 300,
+   "ling": 300,
+   "mat": 400
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
+ },
+ "ENGENHARIA_DE_PRODUCAO|Recife": {
+  "curso": "ENGENHARIA DE PRODUÇÃO",
   "campus": "Recife",
   "pesos": {
    "red": 2.0,
@@ -591,9 +675,11 @@
    "hum": 500,
    "ling": 500,
    "mat": 500
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "ENGENHARIA DE TELECOMUNICAES|Recife": {
+ "ENGENHARIA_DE_TELECOMUNICACOES|Recife": {
   "curso": "ENGENHARIA DE TELECOMUNICAÇÕES",
   "campus": "Recife",
   "pesos": {
@@ -609,9 +695,11 @@
    "hum": 400,
    "ling": 400,
    "mat": 550
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "ENGENHARIA ELTRICA|Recife": {
+ "ENGENHARIA_ELETRICA|Recife": {
   "curso": "ENGENHARIA ELÉTRICA",
   "campus": "Recife",
   "pesos": {
@@ -627,10 +715,12 @@
    "hum": 400,
    "ling": 400,
    "mat": 550
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "ENGENHARIA|Recife": {
-  "curso": "ENGENHARIA",
+ "ENGENHARIA_ELETRONICA|Recife": {
+  "curso": "ENGENHARIA ELETRÔNICA",
   "campus": "Recife",
   "pesos": {
    "red": 1.5,
@@ -645,9 +735,11 @@
    "hum": 400,
    "ling": 400,
    "mat": 600
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "ENGENHARIA MECNICA|Recife": {
+ "ENGENHARIA_MECANICA|Recife": {
   "curso": "ENGENHARIA MECÂNICA",
   "campus": "Recife",
   "pesos": {
@@ -663,9 +755,11 @@
    "hum": 400,
    "ling": 400,
    "mat": 550
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "ENGENHARIA NAVAL|Recife": {
+ "ENGENHARIA_NAVAL|Recife": {
   "curso": "ENGENHARIA NAVAL",
   "campus": "Recife",
   "pesos": {
@@ -681,9 +775,11 @@
    "hum": 400,
    "ling": 400,
    "mat": 550
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "ENGENHARIA QUMICA|Recife": {
+ "ENGENHARIA_QUIMICA|Recife": {
   "curso": "ENGENHARIA QUÍMICA",
   "campus": "Recife",
   "pesos": {
@@ -699,9 +795,11 @@
    "hum": 400,
    "ling": 400,
    "mat": 550
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "ESTATSTICA|Recife": {
+ "ESTATISTICA|Recife": {
   "curso": "ESTATÍSTICA",
   "campus": "Recife",
   "pesos": {
@@ -717,28 +815,32 @@
    "hum": 250,
    "ling": 250,
    "mat": 350
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "ESTUDOS DE MDIA|Recife": {
+ "ESTUDOS_DE_MIDIA|Recife": {
   "curso": "ESTUDOS DE MÍDIA",
   "campus": "Recife",
   "pesos": {
    "red": 3.0,
-   "mat": 1.0,
-   "ling": 2.5,
+   "nat": 1.0,
    "hum": 2.5,
-   "nat": 1.0
+   "ling": 2.5,
+   "mat": 1.0
   },
   "minimas": {
    "red": 250,
-   "mat": 100,
-   "ling": 100,
+   "nat": 100,
    "hum": 100,
-   "nat": 100
-  }
+   "ling": 100,
+   "mat": 100
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "EXPRESSO GRFICA|Recife": {
-  "curso": "EXPRESSÃO GRÁFICA",
+ "EXPRESSAO_GRAFICA_LICENCIATURA|Recife": {
+  "curso": "EXPRESSÃO GRÁFICA - LICENCIATURA",
   "campus": "Recife",
   "pesos": {
    "red": 2.0,
@@ -753,9 +855,11 @@
    "hum": 100,
    "ling": 100,
    "mat": 100
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "FARMCIA|Recife": {
+ "FARMACIA|Recife": {
   "curso": "FARMÁCIA",
   "campus": "Recife",
   "pesos": {
@@ -771,9 +875,11 @@
    "hum": 250,
    "ling": 250,
    "mat": 300
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "FILOSOFIA BACHARELADO|Recife": {
+ "FILOSOFIA_BACHARELADO|Recife": {
   "curso": "FILOSOFIA - BACHARELADO",
   "campus": "Recife",
   "pesos": {
@@ -789,9 +895,11 @@
    "hum": 350,
    "ling": 300,
    "mat": 200
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "FILOSOFIA LICENCIATURA|Recife": {
+ "FILOSOFIA_LICENCIATURA|Recife": {
   "curso": "FILOSOFIA - LICENCIATURA",
   "campus": "Recife",
   "pesos": {
@@ -807,9 +915,11 @@
    "hum": 100,
    "ling": 100,
    "mat": 100
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "FSICA BACHARELADO|Recife": {
+ "FISICA_BACHARELADO|Recife": {
   "curso": "FÍSICA - BACHARELADO",
   "campus": "Recife",
   "pesos": {
@@ -825,9 +935,11 @@
    "hum": 450,
    "ling": 450,
    "mat": 550
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "FSICA LICENCIATURA|Recife": {
+ "FISICA_LICENCIATURA|Recife": {
   "curso": "FÍSICA - LICENCIATURA",
   "campus": "Recife",
   "pesos": {
@@ -843,7 +955,9 @@
    "hum": 400,
    "ling": 400,
    "mat": 400
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
  "FISIOTERAPIA|Recife": {
   "curso": "FISIOTERAPIA",
@@ -861,7 +975,9 @@
    "hum": 350,
    "ling": 350,
    "mat": 350
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
  "FONOAUDIOLOGIA|Recife": {
   "curso": "FONOAUDIOLOGIA",
@@ -879,9 +995,11 @@
    "hum": 300,
    "ling": 400,
    "mat": 300
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "GEOGRAFIA BACHARELADO|Recife": {
+ "GEOGRAFIA_BACHARELADO|Recife": {
   "curso": "GEOGRAFIA – BACHARELADO",
   "campus": "Recife",
   "pesos": {
@@ -897,9 +1015,11 @@
    "hum": 350,
    "ling": 200,
    "mat": 150
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "GEOGRAFIA LICENCIATURA|Recife": {
+ "GEOGRAFIA_LICENCIATURA|Recife": {
   "curso": "GEOGRAFIA – LICENCIATURA",
   "campus": "Recife",
   "pesos": {
@@ -915,7 +1035,9 @@
    "hum": 350,
    "ling": 200,
    "mat": 150
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
  "GEOLOGIA|Recife": {
   "curso": "GEOLOGIA",
@@ -933,10 +1055,12 @@
    "hum": 100,
    "ling": 100,
    "mat": 100
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "GESTO DA|Recife": {
-  "curso": "GESTÃO DA",
+ "GESTAO_DA_INFORMACAO_BACHARELADO|Recife": {
+  "curso": "GESTÃO DA INFORMAÇÃO – BACHARELADO",
   "campus": "Recife",
   "pesos": {
    "red": 3.5,
@@ -951,9 +1075,11 @@
    "hum": 450,
    "ling": 500,
    "mat": 450
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "HISTRIA BACHARELADO|Recife": {
+ "HISTORIA_BACHARELADO|Recife": {
   "curso": "HISTÓRIA - BACHARELADO",
   "campus": "Recife",
   "pesos": {
@@ -969,9 +1095,11 @@
    "hum": 450,
    "ling": 450,
    "mat": 200
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "HISTRIA LICENCIATURA|Recife": {
+ "HISTORIA_LICENCIATURA|Recife": {
   "curso": "HISTÓRIA - LICENCIATURA",
   "campus": "Recife",
   "pesos": {
@@ -987,7 +1115,9 @@
    "hum": 450,
    "ling": 450,
    "mat": 200
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
  "HOTELARIA|Recife": {
   "curso": "HOTELARIA",
@@ -1005,9 +1135,11 @@
    "hum": 400,
    "ling": 400,
    "mat": 300
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "INTELIGNCIA ARTIFICIAL BACHARELADO|Recife": {
+ "INTELIGENCIA_ARTIFICIAL_BACHARELADO|Recife": {
   "curso": "INTELIGÊNCIA ARTIFICIAL - BACHARELADO",
   "campus": "Recife",
   "pesos": {
@@ -1023,7 +1155,9 @@
    "hum": 400,
    "ling": 500,
    "mat": 550
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
  "JORNALISMO|Recife": {
   "curso": "JORNALISMO",
@@ -1041,9 +1175,11 @@
    "hum": 100,
    "ling": 100,
    "mat": 100
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "LETRAS BACHARELADO|Recife": {
+ "LETRAS_BACHARELADO|Recife": {
   "curso": "LETRAS - BACHARELADO",
   "campus": "Recife",
   "pesos": {
@@ -1059,9 +1195,11 @@
    "hum": 200,
    "ling": 200,
    "mat": 100
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "LETRAS LICENCIATURA EM PORTUGUS|Recife": {
+ "LETRAS_LICENCIATURA_EM_PORTUGUES|Recife": {
   "curso": "LETRAS - LICENCIATURA EM PORTUGUÊS",
   "campus": "Recife",
   "pesos": {
@@ -1077,10 +1215,12 @@
    "hum": 300,
    "ling": 400,
    "mat": 300
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "LETRAS LICENCIATURA EM ESPANHOL MATEMTICA E SUAS TECNOLOGIAS 1 100|Recife": {
-  "curso": "LETRAS - LICENCIATURA EM ESPANHOL Matemática e suas Tecnologias 1 100",
+ "LETRAS_LICENCIATURA_EM_ESPANHOL|Recife": {
+  "curso": "LETRAS - LICENCIATURA EM ESPANHOL",
   "campus": "Recife",
   "pesos": {
    "red": 2.5,
@@ -1095,10 +1235,12 @@
    "hum": 200,
    "ling": 200,
    "mat": 100
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "LETRAS LICENCIATURA|Recife": {
-  "curso": "LETRAS - LICENCIATURA",
+ "LETRAS_LICENCIATURA_EM_INGLES|Recife": {
+  "curso": "LETRAS - LICENCIATURA EM INGLÊS",
   "campus": "Recife",
   "pesos": {
    "red": 2.5,
@@ -1113,9 +1255,31 @@
    "hum": 200,
    "ling": 200,
    "mat": 100
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "MATEMTICA BACHARELADO|Recife": {
+ "LETRAS_LICENCIATURA_EM_FRANCES|Recife": {
+  "curso": "LETRAS - LICENCIATURA EM FRANCÊS",
+  "campus": "Recife",
+  "pesos": {
+   "red": 2.5,
+   "nat": 1.0,
+   "hum": 2.5,
+   "ling": 3.0,
+   "mat": 1.0
+  },
+  "minimas": {
+   "red": 300,
+   "nat": 100,
+   "hum": 200,
+   "ling": 200,
+   "mat": 100
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
+ },
+ "MATEMATICA_BACHARELADO|Recife": {
   "curso": "MATEMÁTICA - BACHARELADO",
   "campus": "Recife",
   "pesos": {
@@ -1131,9 +1295,11 @@
    "hum": 200,
    "ling": 300,
    "mat": 400
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "MATEMTICA LICENCIATURA|Recife": {
+ "MATEMATICA_LICENCIATURA|Recife": {
   "curso": "MATEMÁTICA – LICENCIATURA",
   "campus": "Recife",
   "pesos": {
@@ -1149,7 +1315,9 @@
    "hum": 200,
    "ling": 200,
    "mat": 250
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
  "MEDICINA|Recife": {
   "curso": "MEDICINA",
@@ -1167,9 +1335,11 @@
    "hum": 600,
    "ling": 600,
    "mat": 600
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "MUSEOLOGIA BACHARELADO|Recife": {
+ "MUSEOLOGIA_BACHARELADO|Recife": {
   "curso": "MUSEOLOGIA - BACHARELADO",
   "campus": "Recife",
   "pesos": {
@@ -1185,10 +1355,12 @@
    "hum": 300,
    "ling": 300,
    "mat": 200
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "MSICA BACHARELADO|Recife": {
-  "curso": "MÚSICA - BACHARELADO",
+ "MUSICA_BACHARELADO_CANTO|Recife": {
+  "curso": "MÚSICA - BACHARELADO CANTO",
   "campus": "Recife",
   "pesos": {
    "red": 1.0,
@@ -1203,9 +1375,11 @@
    "hum": 250,
    "ling": 250,
    "mat": 250
-  }
+  },
+  "resolucao_especifica": true,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "MSICA BACHARELADO INSTRUMENTO|Recife": {
+ "MUSICA_BACHARELADO_INSTRUMENTO|Recife": {
   "curso": "MÚSICA - BACHARELADO INSTRUMENTO",
   "campus": "Recife",
   "pesos": {
@@ -1221,9 +1395,11 @@
    "hum": 250,
    "ling": 250,
    "mat": 250
-  }
+  },
+  "resolucao_especifica": true,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "MSICA LICENCIATURA|Recife": {
+ "MUSICA_LICENCIATURA|Recife": {
   "curso": "MÚSICA - LICENCIATURA",
   "campus": "Recife",
   "pesos": {
@@ -1239,9 +1415,11 @@
    "hum": 250,
    "ling": 250,
    "mat": 250
-  }
+  },
+  "resolucao_especifica": true,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "NUTRIO BACHARELADO|Recife": {
+ "NUTRICAO_BACHARELADO|Recife": {
   "curso": "NUTRIÇÃO – BACHARELADO",
   "campus": "Recife",
   "pesos": {
@@ -1257,9 +1435,11 @@
    "hum": 400,
    "ling": 400,
    "mat": 400
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "OCEANOGRAFIA BACHARELADO|Recife": {
+ "OCEANOGRAFIA_BACHARELADO|Recife": {
   "curso": "OCEANOGRAFIA – BACHARELADO",
   "campus": "Recife",
   "pesos": {
@@ -1275,7 +1455,9 @@
    "hum": 400,
    "ling": 400,
    "mat": 500
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
  "ODONTOLOGIA|Recife": {
   "curso": "ODONTOLOGIA",
@@ -1293,209 +1475,253 @@
    "hum": 300,
    "ling": 400,
    "mat": 350
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "PEDAGOGIA 400 CINCIAS HUMANAS E SUAS TECNOLOGIAS 20 LICENCIATURA|Recife": {
-  "curso": "PEDAGOGIA - 400 Ciências Humanas e suas Tecnologias 2,0 LICENCIATURA",
+ "PEDAGOGIA_LICENCIATURA|Recife": {
+  "curso": "PEDAGOGIA - LICENCIATURA",
+  "campus": "Recife",
+  "pesos": {
+   "red": 3.0,
+   "nat": 1.0,
+   "hum": 2.0,
+   "ling": 2.5,
+   "mat": 1.5
+  },
+  "minimas": {
+   "red": 500,
+   "nat": 350,
+   "hum": 400,
+   "ling": 400,
+   "mat": 400
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
+ },
+ "PSICOLOGIA|Recife": {
+  "curso": "PSICOLOGIA",
   "campus": "Recife",
   "pesos": {
    "red": 2.5,
    "nat": 2.0,
-   "ling": 2.5,
-   "mat": 1.5,
-   "hum": 3.0
+   "hum": 3.0,
+   "ling": 1.5,
+   "mat": 1.0
   },
   "minimas": {
    "red": 400,
    "nat": 350,
-   "ling": 400,
-   "mat": 400,
-   "hum": 350
-  }
+   "hum": 350,
+   "ling": 350,
+   "mat": 350
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "PUBLICIDADE E|Recife": {
-  "curso": "PUBLICIDADE E",
+ "PUBLICIDADE_E_PROPAGANDA|Recife": {
+  "curso": "PUBLICIDADE E PROPAGANDA",
   "campus": "Recife",
   "pesos": {
-   "ling": 1.5,
-   "mat": 1.0,
    "red": 3.0,
    "nat": 1.0,
-   "hum": 2.5
+   "hum": 2.5,
+   "ling": 2.5,
+   "mat": 1.0
   },
   "minimas": {
-   "ling": 350,
-   "mat": 350,
    "red": 400,
    "nat": 100,
-   "hum": 300
-  }
+   "hum": 300,
+   "ling": 350,
+   "mat": 100
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "PROPAGANDA|Recife": {
-  "curso": "PROPAGANDA",
+ "QUIMICA_INDUSTRIAL|Recife": {
+  "curso": "QUÍMICA INDUSTRIAL",
   "campus": "Recife",
   "pesos": {
-   "ling": 2.5,
-   "mat": 1.0,
    "red": 2.0,
    "nat": 3.0,
-   "hum": 1.0
+   "hum": 1.0,
+   "ling": 1.0,
+   "mat": 3.0
   },
   "minimas": {
-   "ling": 350,
-   "mat": 100,
    "red": 300,
    "nat": 300,
-   "hum": 300
-  }
+   "hum": 300,
+   "ling": 300,
+   "mat": 300
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "QUMICA|Recife": {
-  "curso": "QUÍMICA",
+ "QUIMICA_BACHARELADO|Recife": {
+  "curso": "QUÍMICA - BACHARELADO",
   "campus": "Recife",
   "pesos": {
-   "ling": 1.0,
-   "mat": 3.0,
    "red": 2.0,
    "nat": 3.0,
-   "hum": 1.0
+   "hum": 1.0,
+   "ling": 2.0,
+   "mat": 2.0
   },
   "minimas": {
-   "ling": 300,
-   "mat": 300,
    "red": 400,
    "nat": 300,
-   "hum": 300
-  }
+   "hum": 300,
+   "ling": 300,
+   "mat": 300
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "BACHARELADO QUMICA|Recife": {
-  "curso": "BACHARELADO QUÍMICA –",
+ "QUIMICA_LICENCIATURA|Recife": {
+  "curso": "QUÍMICA – LICENCIATURA",
   "campus": "Recife",
   "pesos": {
-   "ling": 2.0,
-   "mat": 2.0,
    "red": 2.0,
    "nat": 3.0,
-   "hum": 1.0
+   "hum": 1.0,
+   "ling": 2.0,
+   "mat": 2.0
   },
   "minimas": {
-   "ling": 300,
-   "mat": 300,
    "red": 400,
    "nat": 300,
-   "hum": 300
-  }
+   "hum": 300,
+   "ling": 300,
+   "mat": 300
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "LICENCIATURA|Recife": {
-  "curso": "LICENCIATURA",
+ "SECRETARIADO|Recife": {
+  "curso": "SECRETARIADO",
   "campus": "Recife",
   "pesos": {
-   "ling": 2.0,
-   "mat": 2.0,
    "red": 3.0,
    "nat": 1.0,
-   "hum": 2.0
+   "hum": 2.0,
+   "ling": 2.5,
+   "mat": 1.5
   },
   "minimas": {
-   "ling": 300,
-   "mat": 300,
    "red": 500,
    "nat": 400,
-   "hum": 400
-  }
+   "hum": 400,
+   "ling": 500,
+   "mat": 400
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "SERVIO SOCIAL|Recife": {
+ "SERVICO_SOCIAL|Recife": {
   "curso": "SERVIÇO SOCIAL",
   "campus": "Recife",
   "pesos": {
-   "ling": 2.5,
-   "mat": 1.5,
    "red": 3.0,
    "nat": 1.0,
-   "hum": 3.0
+   "hum": 3.0,
+   "ling": 2.0,
+   "mat": 1.0
   },
   "minimas": {
-   "ling": 500,
-   "mat": 400,
    "red": 400,
    "nat": 100,
-   "hum": 300
-  }
+   "hum": 300,
+   "ling": 200,
+   "mat": 100
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "SISTEMAS DE|Recife": {
-  "curso": "SISTEMAS DE",
+ "SISTEMAS_DE_INFORMACAO|Recife": {
+  "curso": "SISTEMAS DE INFORMAÇÃO",
   "campus": "Recife",
   "pesos": {
-   "ling": 2.0,
-   "mat": 1.0,
    "red": 3.0,
    "nat": 1.0,
-   "hum": 1.0
+   "hum": 1.0,
+   "ling": 1.0,
+   "mat": 4.0
   },
   "minimas": {
-   "ling": 200,
-   "mat": 100,
    "red": 500,
    "nat": 400,
-   "hum": 400
-  }
+   "hum": 400,
+   "ling": 400,
+   "mat": 550
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "TEATRO LICENCIATURA|Recife": {
+ "TEATRO_LICENCIATURA|Recife": {
   "curso": "TEATRO – LICENCIATURA",
   "campus": "Recife",
   "pesos": {
-   "ling": 1.0,
-   "mat": 4.0,
    "red": 4.0,
    "nat": 1.0,
-   "hum": 2.0
+   "hum": 2.0,
+   "ling": 2.0,
+   "mat": 1.0
   },
   "minimas": {
-   "ling": 400,
-   "mat": 550,
    "red": 400,
    "nat": 250,
-   "hum": 350
-  }
+   "hum": 350,
+   "ling": 350,
+   "mat": 250
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "TERAPIA OCUPACIONAL|Recife": {
+ "TERAPIA_OCUPACIONAL|Recife": {
   "curso": "TERAPIA OCUPACIONAL",
   "campus": "Recife",
   "pesos": {
-   "ling": 2.0,
-   "mat": 1.0,
    "red": 2.5,
    "nat": 2.5,
-   "hum": 2.0
+   "hum": 2.0,
+   "ling": 2.0,
+   "mat": 1.0
   },
   "minimas": {
-   "ling": 350,
-   "mat": 250,
    "red": 300,
    "nat": 300,
-   "hum": 300
-  }
+   "hum": 300,
+   "ling": 300,
+   "mat": 300
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
  "TURISMO|Recife": {
   "curso": "TURISMO",
   "campus": "Recife",
   "pesos": {
-   "ling": 2.0,
-   "mat": 1.0,
    "red": 3.0,
    "nat": 1.0,
-   "hum": 2.0
+   "hum": 2.0,
+   "ling": 2.0,
+   "mat": 2.0
   },
   "minimas": {
-   "ling": 300,
-   "mat": 300,
    "red": 400,
    "nat": 200,
-   "hum": 400
-  }
+   "hum": 400,
+   "ling": 400,
+   "mat": 300
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "ADMINISTRAO|Caruaru": {
+ "ADMINISTRACAO|Agreste (Caruaru)": {
   "curso": "ADMINISTRAÇÃO",
-  "campus": "Caruaru",
+  "campus": "Agreste (Caruaru)",
   "pesos": {
    "red": 2.0,
    "nat": 1.0,
@@ -1509,11 +1735,13 @@
    "hum": 400,
    "ling": 400,
    "mat": 400
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "CINCIAS ECONMICAS|Caruaru": {
+ "CIENCIAS_ECONOMICAS|Agreste (Caruaru)": {
   "curso": "CIÊNCIAS ECONÔMICAS",
-  "campus": "Caruaru",
+  "campus": "Agreste (Caruaru)",
   "pesos": {
    "red": 2.0,
    "nat": 1.0,
@@ -1527,11 +1755,13 @@
    "hum": 300,
    "ling": 300,
    "mat": 300
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "COMUNICAO SOCIAL|Caruaru": {
+ "COMUNICACAO_SOCIAL|Agreste (Caruaru)": {
   "curso": "COMUNICAÇÃO SOCIAL",
-  "campus": "Caruaru",
+  "campus": "Agreste (Caruaru)",
   "pesos": {
    "red": 3.0,
    "nat": 1.0,
@@ -1545,170 +1775,192 @@
    "hum": 200,
    "ling": 200,
    "mat": 100
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "450 REDAO 25|Caruaru": {
-  "curso": "450 Redação 2,5",
-  "campus": "Caruaru",
+ "DESIGN|Agreste (Caruaru)": {
+  "curso": "DESIGN",
+  "campus": "Agreste (Caruaru)",
   "pesos": {
+   "red": 2.5,
    "nat": 1.0,
    "hum": 2.0,
    "ling": 2.5,
-   "mat": 2.0,
-   "red": 1.5
+   "mat": 2.0
   },
   "minimas": {
+   "red": 450,
    "nat": 350,
    "hum": 400,
    "ling": 400,
-   "mat": 400,
-   "red": 500
-  }
+   "mat": 400
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "ENGENHARIA CIVIL|Caruaru": {
+ "ENGENHARIA_CIVIL|Agreste (Caruaru)": {
   "curso": "ENGENHARIA CIVIL",
-  "campus": "Caruaru",
+  "campus": "Agreste (Caruaru)",
   "pesos": {
+   "red": 1.5,
    "nat": 2.0,
    "hum": 1.0,
    "ling": 2.0,
-   "mat": 3.5,
-   "red": 2.0
+   "mat": 3.5
   },
   "minimas": {
+   "red": 500,
    "nat": 500,
    "hum": 300,
    "ling": 300,
-   "mat": 500,
-   "red": 500
-  }
+   "mat": 500
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "ENGENHARIA DE|Caruaru": {
-  "curso": "ENGENHARIA DE",
-  "campus": "Caruaru",
+ "ENGENHARIA_DE_PRODUCAO|Agreste (Caruaru)": {
+  "curso": "ENGENHARIA DE PRODUÇÃO",
+  "campus": "Agreste (Caruaru)",
   "pesos": {
+   "red": 2.0,
    "nat": 2.0,
    "hum": 1.0,
    "ling": 2.0,
-   "mat": 3.5,
-   "red": 2.0
+   "mat": 3.5
   },
   "minimas": {
+   "red": 500,
    "nat": 500,
    "hum": 300,
    "ling": 300,
-   "mat": 500,
-   "red": 400
-  }
+   "mat": 500
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "FSICA LICENCIATURA|Caruaru": {
+ "FISICA_LICENCIATURA|Agreste (Caruaru)": {
   "curso": "FÍSICA - LICENCIATURA",
-  "campus": "Caruaru",
+  "campus": "Agreste (Caruaru)",
   "pesos": {
+   "red": 2.0,
    "nat": 3.0,
    "hum": 1.0,
    "ling": 1.0,
-   "mat": 3.0,
-   "red": 2.0
+   "mat": 3.0
   },
   "minimas": {
+   "red": 400,
    "nat": 400,
    "hum": 300,
    "ling": 300,
-   "mat": 400,
-   "red": 400
-  }
+   "mat": 400
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "INTERDISCIPLINAR EM|Caruaru": {
-  "curso": "INTERDISCIPLINAR EM",
-  "campus": "Caruaru",
+ "INTERDISCIPLINAR_EM_CIENCIA_E_TECNOLOGIA|Agreste (Caruaru)": {
+  "curso": "INTERDISCIPLINAR EM CIÊNCIA E TECNOLOGIA",
+  "campus": "Agreste (Caruaru)",
   "pesos": {
-   "mat": 3.0,
-   "ling": 1.5,
-   "hum": 1.0,
+   "red": 2.0,
    "nat": 2.5,
-   "red": 2.0
+   "hum": 1.0,
+   "ling": 1.5,
+   "mat": 3.0
   },
   "minimas": {
-   "mat": 400,
-   "ling": 300,
-   "hum": 200,
+   "red": 400,
    "nat": 400,
-   "red": 250
-  }
+   "hum": 200,
+   "ling": 300,
+   "mat": 400
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "LICENCIATURA|Caruaru": {
-  "curso": "LICENCIATURA",
-  "campus": "Caruaru",
+ "MATEMATICA_LICENCIATURA|Agreste (Caruaru)": {
+  "curso": "MATEMÁTICA – LICENCIATURA",
+  "campus": "Agreste (Caruaru)",
   "pesos": {
+   "red": 2.0,
    "nat": 1.5,
    "hum": 1.0,
    "ling": 1.5,
-   "mat": 4.0,
-   "red": 2.5
+   "mat": 4.0
   },
   "minimas": {
+   "red": 250,
    "nat": 200,
    "hum": 200,
    "ling": 200,
-   "mat": 250,
-   "red": 400
-  }
+   "mat": 250
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "MEDICINA|Caruaru": {
+ "MEDICINA|Agreste (Caruaru)": {
   "curso": "MEDICINA",
-  "campus": "Caruaru",
+  "campus": "Agreste (Caruaru)",
   "pesos": {
+   "red": 2.5,
    "nat": 2.5,
    "hum": 2.0,
    "ling": 1.5,
-   "mat": 1.5,
-   "red": 1.0
+   "mat": 1.5
   },
   "minimas": {
+   "red": 400,
    "nat": 450,
    "hum": 350,
    "ling": 450,
-   "mat": 350,
-   "red": 200
-  }
+   "mat": 350
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "PEDAGOGIA LICENCIATURA|Caruaru": {
+ "PEDAGOGIA_LICENCIATURA|Agreste (Caruaru)": {
   "curso": "PEDAGOGIA - LICENCIATURA",
-  "campus": "Caruaru",
+  "campus": "Agreste (Caruaru)",
   "pesos": {
+   "red": 1.0,
    "nat": 2.0,
    "hum": 2.0,
    "ling": 2.5,
-   "mat": 2.5,
-   "red": 1.0
+   "mat": 2.5
   },
   "minimas": {
+   "red": 200,
    "nat": 200,
    "hum": 200,
    "ling": 200,
-   "mat": 200,
-   "red": 500
-  }
+   "mat": 200
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "QUMICA LICENCIATURA|Caruaru": {
+ "QUIMICA_LICENCIATURA|Agreste (Caruaru)": {
   "curso": "QUÍMICA - LICENCIATURA",
-  "campus": "Caruaru",
+  "campus": "Agreste (Caruaru)",
   "pesos": {
+   "red": 1.0,
    "nat": 3.0,
    "hum": 2.0,
    "ling": 1.0,
    "mat": 3.0
   },
   "minimas": {
+   "red": 500,
    "nat": 300,
    "hum": 200,
    "ling": 200,
    "mat": 300
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "CINCIAS BIOLGICAS|Vitória": {
-  "curso": "CIÊNCIAS BIOLÓGICAS –",
+ "CIENCIAS_BIOLOGICAS_LICENCIATURA|Vitória": {
+  "curso": "CIÊNCIAS BIOLÓGICAS – LICENCIATURA",
   "campus": "Vitória",
   "pesos": {
    "red": 2.5,
@@ -1723,9 +1975,11 @@
    "hum": 400,
    "ling": 400,
    "mat": 400
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "EDUCAO FSICA BACHARELADO|Vitória": {
+ "EDUCACAO_FISICA_BACHARELADO|Vitória": {
   "curso": "EDUCAÇÃO FÍSICA - BACHARELADO",
   "campus": "Vitória",
   "pesos": {
@@ -1741,9 +1995,11 @@
    "hum": 400,
    "ling": 400,
    "mat": 400
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "EDUCAO FSICA LICENCIATURA|Vitória": {
+ "EDUCACAO_FISICA_LICENCIATURA|Vitória": {
   "curso": "EDUCAÇÃO FÍSICA - LICENCIATURA",
   "campus": "Vitória",
   "pesos": {
@@ -1759,7 +2015,9 @@
    "hum": 400,
    "ling": 400,
    "mat": 400
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
  "ENFERMAGEM|Vitória": {
   "curso": "ENFERMAGEM",
@@ -1777,9 +2035,11 @@
    "hum": 400,
    "ling": 400,
    "mat": 400
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "NUTRIO|Vitória": {
+ "NUTRICAO|Vitória": {
   "curso": "NUTRIÇÃO",
   "campus": "Vitória",
   "pesos": {
@@ -1795,9 +2055,11 @@
    "hum": 400,
    "ling": 400,
    "mat": 400
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "SADE COLETIVA|Vitória": {
+ "SAUDE_COLETIVA|Vitória": {
   "curso": "SAÚDE COLETIVA",
   "campus": "Vitória",
   "pesos": {
@@ -1813,10 +2075,12 @@
    "hum": 400,
    "ling": 400,
    "mat": 400
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "HISTRIA|Sertânia": {
-  "curso": "HISTÓRIA –",
+ "HISTORIA_LICENCIATURA|Sertânia": {
+  "curso": "HISTÓRIA – LICENCIATURA",
   "campus": "Sertânia",
   "pesos": {
    "red": 3.0,
@@ -1831,9 +2095,11 @@
    "hum": 300,
    "ling": 300,
    "mat": 250
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "GESTO PBLICA BACHARELADO|Sertânia": {
+ "GESTAO_PUBLICA_BACHARELADO|Sertânia": {
   "curso": "GESTÃO PÚBLICA - BACHARELADO",
   "campus": "Sertânia",
   "pesos": {
@@ -1849,10 +2115,12 @@
    "hum": 300,
    "ling": 300,
    "mat": 250
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "ENGENHARIA DE RECURSOS HDRICOS DO MEIO AMBIENTE|Sertânia": {
-  "curso": "ENGENHARIA DE RECURSOS HÍDRICOS DO MEIO AMBIENTE",
+ "ENGENHARIA_DE_RECURSOS_HIDRICOS_DO_MEIO_AMBIENTE_BACHARELADO|Sertânia": {
+  "curso": "ENGENHARIA DE RECURSOS HÍDRICOS DO MEIO AMBIENTE - BACHARELADO",
   "campus": "Sertânia",
   "pesos": {
    "red": 2.0,
@@ -1867,10 +2135,12 @@
    "hum": 250,
    "ling": 250,
    "mat": 300
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "ENGENHARIA DE|Sertânia": {
-  "curso": "ENGENHARIA DE",
+ "ENGENHARIA_DE_ENERGIAS_RENOVAVEIS_BACHARELADO|Sertânia": {
+  "curso": "ENGENHARIA DE ENERGIAS RENOVÁVEIS - BACHARELADO",
   "campus": "Sertânia",
   "pesos": {
    "red": 2.0,
@@ -1885,9 +2155,11 @@
    "hum": 250,
    "ling": 250,
    "mat": 300
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  },
- "MEDICINA VETERINRIA|Sertânia": {
+ "MEDICINA_VETERINARIA|Sertânia": {
   "curso": "MEDICINA VETERINÁRIA",
   "campus": "Sertânia",
   "pesos": {
@@ -1903,6 +2175,8 @@
    "hum": 250,
    "ling": 250,
    "mat": 250
-  }
+  },
+  "resolucao_especifica": false,
+  "fonte": "Res. CEPE 12/2025, Anexo consolidado pela Res. CEPE 18/2025 (SiSU 2026)"
  }
 }

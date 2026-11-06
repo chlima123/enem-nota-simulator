@@ -28,6 +28,9 @@ UFPE = load_ufpe()
 AREAS = ["Ciências da Natureza", "Ciências Humanas", "Linguagens e Códigos", "Matemática"]
 PESO_KEYS = {"red": "Redação", "nat": "Ciências da Natureza", "hum": "Ciências Humanas",
              "ling": "Linguagens e Códigos", "mat": "Matemática"}
+# área da prova objetiva -> chave de peso
+AB = {"Ciências da Natureza": "nat", "Ciências Humanas": "hum",
+      "Linguagens e Códigos": "ling", "Matemática": "mat"}
 
 st.set_page_config(page_title="Simulador de Nota ENEM", page_icon="🎯", layout="centered")
 
@@ -38,15 +41,10 @@ st.caption("Projeção baseada nos microdados do ENEM 2025 (INEP) e pesos oficia
 # Seleção de curso UFPE
 # ──────────────────────────────────────────────
 st.sidebar.header("🎓 Curso (UFPE)")
-cursos = sorted(set(f"{v['curso']} — {v['campus']}" for v in UFPE.values()))
+cursos = sorted(f"{v['curso']} — {v['campus']}" for v in UFPE.values())
 curso_sel = st.sidebar.selectbox("Selecione o curso", cursos, index=0)
 
-# encontrar os pesos do curso selecionado (caso haja duplicatas por campus)
-curso_key = None
-for k, v in UFPE.items():
-    if f"{v['curso']} — {v['campus']}" == curso_sel:
-        curso_key = k
-        break
+curso_key = next(k for k, v in UFPE.items() if f"{v['curso']} — {v['campus']}" == curso_sel)
 curso_info = UFPE[curso_key]
 pesos = curso_info["pesos"]
 minimas = curso_info["minimas"]
@@ -54,9 +52,15 @@ minimas = curso_info["minimas"]
 st.sidebar.markdown("---")
 st.sidebar.markdown("#### Pesos do curso selecionado")
 for ab, nome in PESO_KEYS.items():
-    p = pesos.get(ab, 0)
-    mn = minimas.get(ab, 0)
-    st.sidebar.markdown(f"**{nome}:** peso **{p:g}** · mín. {mn}")
+    st.sidebar.markdown(f"**{nome}:** peso **{pesos[ab]:g}** · mín. {minimas[ab]}")
+st.sidebar.caption(f"Soma dos pesos: {sum(pesos.values()):g}")
+
+if curso_info.get("resolucao_especifica"):
+    st.warning(
+        "Este curso **não é selecionado pelo SiSU** pela Res. CEPE 12/2025 "
+        "(art. 1º, parágrafo único): Música e Dança têm resolução específica e prova de "
+        "habilidade específica. Pesos e notas mínimas abaixo são apenas referência."
+    )
 
 # ──────────────────────────────────────────────
 # Entrada de notas/acertos
@@ -78,10 +82,9 @@ acertos["Matemática"] = st.slider("Matemática (MT)", 0, 45, 34)
 # ──────────────────────────────────────────────
 def faixa_nota(area, n):
     """Retorna dict com min/p25/med/p75/max para n acertos na área, ou None."""
-    data = TRI.get(area, {})
-    return data.get(str(n))
+    return TRI.get(area, {}).get(str(n))
 
-# Cenários: mediana, p25, p75, pior, melhor
+# Cenários: pior, faixa realista (p25–p75) e melhor caso
 cenarios = {
     "Pior caso": "min",
     "Realista (p25)": "p25",
@@ -91,26 +94,31 @@ cenarios = {
 }
 
 def nota_final(stat):
-    soma_num = pesos.get("red", 0) * nota_redacao
-    soma_den = pesos.get("red", 0)
-    valid = True
-    detalhes = {}
+    """Média ponderada das 5 provas no cenário `stat` (art. 5º).
+
+    Devolve (nota, abaixo) onde `abaixo` lista as provas com nota inferior à
+    mínima exigida pelo curso — o candidato é eliminado (art. 6º), então a
+    nota não é exibida como válida nesse caso.
+    """
+    acima_minimo = nota_redacao >= minimas["red"]
+    abaixo = [] if acima_minimo else ["Redação"]
+    soma_num = pesos["red"] * nota_redacao
+    soma_den = pesos["red"]
+
     for area in AREAS:
+        ab = AB[area]
         f = faixa_nota(area, acertos[area])
-        p = pesos.get("nat" if area == "Ciências da Natureza"
-                      else "hum" if area == "Ciências Humanas"
-                      else "ling" if area == "Linguagens e Códigos"
-                      else "mat", 0)
-        if f and stat in f and p:
-            nota = f[stat]
-            soma_num += p * nota
-            soma_den += p
-            detalhes[area] = nota
-        else:
-            valid = False
-    if not valid or soma_den == 0:
-        return None, detalhes
-    return soma_num / soma_den, detalhes
+        if not f or stat not in f or not pesos[ab]:
+            return None, ["sem dados TRI para esse nº de acertos"]
+        nota = f[stat]
+        soma_num += pesos[ab] * nota
+        soma_den += pesos[ab]
+        if nota < minimas[ab]:
+            abaixo.append(PESO_KEYS[ab])
+
+    if soma_den == 0:
+        return None, ["pesos zerados"]
+    return soma_num / soma_den, abaixo
 
 # Tabela de notas por área
 st.header("📊 Notas TRI por área")
@@ -137,28 +145,32 @@ st.table(pd.DataFrame(tabela))
 # ──────────────────────────────────────────────
 st.header(f"🏆 Nota final — {curso_sel}")
 
+notas_cenario = {}
 resultados = []
 for nome, stat in cenarios.items():
-    final, _ = nota_final(stat)
-    resultados.append({"Cenário": nome, "Nota final": f"{final:.1f}" if final else "—"})
+    final, abaixo = nota_final(stat)
+    notas_cenario[nome] = final
+    if final is None:
+        status = "—"
+        valor = "—"
+    elif abaixo:
+        status = "❌ Eliminado: " + ", ".join(abaixo) + " abaixo do mínimo"
+        valor = f"{final:.1f} (não vale)"
+    else:
+        status = "✅ Notas mínimas atingidas"
+        valor = f"{final:.1f}"
+    resultados.append({"Cenário": nome, "Nota final": valor, "Status": status})
 
 st.table(pd.DataFrame(resultados))
 
-# Destaque da faixa realista
-_, mediana, _ = None, None, None
-for nome, stat in cenarios.items():
-    final, _ = nota_final(stat)
-    if nome == "Realista (mediana)":
-        mediana = final
-    if nome == "Realista (p25)":
-        _p25 = final
-    if nome == "Realista (p75)":
-        _p75 = final
+mediana = notas_cenario.get("Realista (mediana)")
+p25 = notas_cenario.get("Realista (p25)")
+p75 = notas_cenario.get("Realista (p75)")
 
 if mediana:
     st.metric("Nota realista (mediana)", f"{mediana:.1f}")
-    if "_p25" in locals() and _p75 in locals():
-        st.caption(f"Faixa realista: **{_p25:.1f} – {_p75:.1f}** (p25–p75)")
+    if p25 and p75:
+        st.caption(f"Faixa realista: **{p25:.1f} – {p75:.1f}** (p25–p75)")
 
 # ──────────────────────────────────────────────
 # Verificação de notas mínimas
@@ -166,17 +178,18 @@ if mediana:
 st.header("✅ Notas mínimas (ponto de corte)")
 verificacao = []
 for ab, nome in PESO_KEYS.items():
-    mn = minimas.get(ab, 0)
+    mn = minimas[ab]
     if ab == "red":
         nota = nota_redacao
     else:
-        area = "Ciências da Natureza" if ab == "nat" else "Ciências Humanas" if ab == "hum" else "Linguagens e Códigos" if ab == "ling" else "Matemática"
+        area = next(a for a, k in AB.items() if k == ab)
         f = faixa_nota(area, acertos[area])
         nota = f["med"] if f else 0
-    ok = nota >= mn
     verificacao.append({"Prova": nome, "Nota (mediana)": f"{nota:.0f}", "Mínima": mn,
-                        "Status": "✅ OK" if ok else "❌ Abaixo"})
+                        "Status": "✅ OK" if nota >= mn else "❌ Abaixo"})
 st.table(pd.DataFrame(verificacao))
+st.caption("Notas mínimas são eliminatórias (art. 6º): abaixo delas o candidato não é classificado, "
+           "mesmo que a média ponderada seja alta.")
 
 # ──────────────────────────────────────────────
 # Análise
@@ -188,4 +201,4 @@ st.markdown("""
 - **Priorize as áreas de maior peso** para maximizar a nota no seu curso.
 """)
 
-st.caption("Dados: INEP (microdados ENEM 2025) · UFPE Resolução CEPE 12/2025 e 18/2025. Projeção histórica, sujeita a recalibração TRI por edição.")
+st.caption("Dados: INEP (microdados ENEM 2025) · UFPE Resoluções CEPE 12/2025 e 18/2025. Projeção histórica, sujeita a recalibração TRI por edição.")
